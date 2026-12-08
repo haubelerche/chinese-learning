@@ -1,0 +1,647 @@
+{
+  "schemaVersion": 1,
+  "id": "proposal:vi-beginner-days15-90",
+  "status": "draft",
+  "createdAt": "2026-11-12",
+  "runtimeImport": false,
+  "assumptionsVi": [
+    "Người Việt trưởng thành, tiếng phổ thông giản thể; đã học nội dung nhập môn 14 ngày.",
+    "Các ngày là vị trí trong chương trình, không phải lịch bắt buộc.",
+    "Danh mục từ gợi ý chưa đầy đủ; không phải danh mục HSK đã đối chiếu.",
+    "Mỗi module cần giáo viên rà prerequisites, từ mới, âm đọc và nội dung trước khi xuất bản."
+  ],
+  "hskMapping": {
+    "status": "unverified",
+    "framework": "gf0025-2021",
+    "candidateSyllabus": "hsk3-2025-11",
+    "mappedItems": 0,
+    "claim": "Không chứng nhận cấp HSK"
+  },
+  "sessionBudgetMinutes": {
+    "dueReview": 8,
+    "newInput": 7,
+    "listeningReading": 5,
+    "writing": 5,
+    "speaking": 5,
+    "total": 30
+  },
+  "adaptationVi": "Nếu ôn đến hạn vượt ngân sách, giảm nội dung mới; không tự ép hoàn thành ngày và không xóa backlog.",
+  "weeklyPattern": [
+    "Giới thiệu nhiệm vụ và từ khóa",
+    "Nghe phân biệt và nhớ nghĩa",
+    "Đọc trong ngữ cảnh mới, viết chữ không mẫu",
+    "Luyện mẫu câu và sửa lỗi",
+    "Hội thoại theo nhiệm vụ",
+    "Đọc/nghe mở rộng có từ kiểm soát",
+    "Đánh giá chưa gặp và xử lý lỗi"
+  ],
+  "modules": [
+    {
+      "id": "module:drinks",
+      "startDay": 15,
+      "endDay": 21,
+      "titleVi": "Chọn đồ uống và giao tiếp lịch sự",
+      "prerequisiteModuleIds": [
+        "starter:days01-14"
+      ],
+      "canDoVi": [
+        "Nêu đồ uống muốn dùng",
+        "Hỏi lựa chọn A hay B",
+        "Xác nhận số cốc"
+      ],
+      "candidateNewWords": [
+        "要",
+        "杯",
+        "咖啡",
+        "还是",
+        "请",
+        "谢谢"
+      ],
+      "candidateGrammarIds": [
+        "choice-haishi",
+        "yao-object",
+        "number-classifier-noun"
+      ],
+      "recycledWords": [
+        "我",
+        "你",
+        "喝",
+        "水",
+        "茶",
+        "想"
+      ],
+      "evidenceTasksVi": [
+        "Nghe phân biệt lựa chọn",
+        "Viết nhớ chữ 杯/要",
+        "Hội thoại 4 lượt"
+      ],
+      "referenceSourceIds": [
+        "new-hsk-course",
+        "chinese-unlocked",
+        "chinesepod"
+      ],
+      "contentStatus": "draft",
+      "hskMappingStatus": "unverified",
+      "releaseChecks": [
+        "lexical_scope_review",
+        "grammar_review",
+        "pinyin_review",
+        "audio_review",
+        "exercise_review",
+        "license_review"
+      ],
+      "assessment": {
+        "pool": "held_out",
+        "seenInPractice": false,
+        "pronunciationScoring": "unavailable_until_calibrated",
+        "passRuleVi": "Giáo viên chốt rubric trước khi phát hành; báo riêng từng kỹ năng và số mẫu."
+      }
+    },
+    {
+      "id": "module:time",
+      "startDay": 22,
+      "endDay": 28,
+      "titleVi": "Ngày, giờ và lịch hẹn",
+      "prerequisiteModuleIds": [
+        "module:drinks"
+      ],
+      "canDoVi": [
+        "Hỏi và trả lời giờ",
+        "Hiểu thời gian hẹn"
+      ],
+      "candidateNewWords": [
+        "今天",
+        "明天",
+        "现在",
+        "点",
+        "分",
+        "星期"
+      ],
+      "candidateGrammarIds": [
+        "time-before-verb",
+        "time-question"
+      ],
+      "recycledWords": [
+        "几",
+        "什么",
+        "是"
+      ],
+      "evidenceTasksVi": [
+        "Nghe chọn giờ trên lịch",
+        "Hẹn bằng câu ngắn"
+      ],
+      "referenceSourceIds": [
+        "chinese-unlocked",
+        "pku-coursera"
+      ],
+      "contentStatus": "draft",
+      "hskMappingStatus": "unverified",
+      "releaseChecks": [
+        "lexical_scope_review",
+        "grammar_review",
+        "pinyin_review",
+        "audio_review",
+        "exercise_review",
+        "license_review"
+      ],
+      "assessment": {
+        "pool": "held_out",
+        "seenInPractice": false,
+        "pronunciationScoring": "unavailable_until_calibrated",
+        "passRuleVi": "Giáo viên chốt rubric trước khi phát hành; báo riêng từng kỹ năng và số mẫu."
+      }
+    },
+    {
+      "id": "module:location",
+      "startDay": 29,
+      "endDay": 35,
+      "titleVi": "Địa điểm và vị trí",
+      "prerequisiteModuleIds": [
+        "module:time"
+      ],
+      "canDoVi": [
+        "Hỏi người/vật ở đâu",
+        "Mô tả vị trí đơn giản"
+      ],
+      "candidateNewWords": [
+        "在",
+        "哪里",
+        "学校",
+        "商店",
+        "这里",
+        "那里"
+      ],
+      "candidateGrammarIds": [
+        "zai-location",
+        "nali-question"
+      ],
+      "recycledWords": [
+        "这",
+        "那",
+        "家"
+      ],
+      "evidenceTasksVi": [
+        "Đọc sơ đồ",
+        "Đóng vai tìm địa điểm"
+      ],
+      "referenceSourceIds": [
+        "npcr",
+        "developing-chinese"
+      ],
+      "contentStatus": "draft",
+      "hskMappingStatus": "unverified",
+      "releaseChecks": [
+        "lexical_scope_review",
+        "grammar_review",
+        "pinyin_review",
+        "audio_review",
+        "exercise_review",
+        "license_review"
+      ],
+      "assessment": {
+        "pool": "held_out",
+        "seenInPractice": false,
+        "pronunciationScoring": "unavailable_until_calibrated",
+        "passRuleVi": "Giáo viên chốt rubric trước khi phát hành; báo riêng từng kỹ năng và số mẫu."
+      }
+    },
+    {
+      "id": "module:shopping",
+      "startDay": 36,
+      "endDay": 42,
+      "titleVi": "Mua hàng và số tiền",
+      "prerequisiteModuleIds": [
+        "module:location"
+      ],
+      "canDoVi": [
+        "Hỏi giá",
+        "Chọn đồ và số lượng"
+      ],
+      "candidateNewWords": [
+        "多少",
+        "钱",
+        "块",
+        "买",
+        "本",
+        "书"
+      ],
+      "candidateGrammarIds": [
+        "duoshao-qian",
+        "number-classifier-noun"
+      ],
+      "recycledWords": [
+        "一",
+        "二",
+        "三",
+        "几"
+      ],
+      "evidenceTasksVi": [
+        "Nghe giá",
+        "Mua hàng qua hai lượt hỏi"
+      ],
+      "referenceSourceIds": [
+        "new-hsk-course",
+        "pku-coursera"
+      ],
+      "contentStatus": "draft",
+      "hskMappingStatus": "unverified",
+      "releaseChecks": [
+        "lexical_scope_review",
+        "grammar_review",
+        "pinyin_review",
+        "audio_review",
+        "exercise_review",
+        "license_review"
+      ],
+      "assessment": {
+        "pool": "held_out",
+        "seenInPractice": false,
+        "pronunciationScoring": "unavailable_until_calibrated",
+        "passRuleVi": "Giáo viên chốt rubric trước khi phát hành; báo riêng từng kỹ năng và số mẫu."
+      }
+    },
+    {
+      "id": "module:food",
+      "startDay": 43,
+      "endDay": 49,
+      "titleVi": "Ăn uống và sở thích",
+      "prerequisiteModuleIds": [
+        "module:shopping"
+      ],
+      "canDoVi": [
+        "Gọi món đơn giản",
+        "Nêu sở thích và phủ định"
+      ],
+      "candidateNewWords": [
+        "吃",
+        "米饭",
+        "面条",
+        "喜欢",
+        "菜",
+        "也"
+      ],
+      "candidateGrammarIds": [
+        "xihuan-object",
+        "ye-adverb"
+      ],
+      "recycledWords": [
+        "喝",
+        "不",
+        "要"
+      ],
+      "evidenceTasksVi": [
+        "Nghe có/không thích",
+        "Viết ghi chú gọi món"
+      ],
+      "referenceSourceIds": [
+        "chinesepod",
+        "mandarin-bean"
+      ],
+      "contentStatus": "draft",
+      "hskMappingStatus": "unverified",
+      "releaseChecks": [
+        "lexical_scope_review",
+        "grammar_review",
+        "pinyin_review",
+        "audio_review",
+        "exercise_review",
+        "license_review"
+      ],
+      "assessment": {
+        "pool": "held_out",
+        "seenInPractice": false,
+        "pronunciationScoring": "unavailable_until_calibrated",
+        "passRuleVi": "Giáo viên chốt rubric trước khi phát hành; báo riêng từng kỹ năng và số mẫu."
+      }
+    },
+    {
+      "id": "module:people",
+      "startDay": 50,
+      "endDay": 56,
+      "titleVi": "Gia đình, bạn bè và học tập",
+      "prerequisiteModuleIds": [
+        "module:food"
+      ],
+      "canDoVi": [
+        "Giới thiệu người",
+        "Hỏi về sinh hoạt/học tập"
+      ],
+      "candidateNewWords": [
+        "朋友",
+        "老师",
+        "学生",
+        "学习",
+        "汉语",
+        "工作"
+      ],
+      "candidateGrammarIds": [
+        "identity-review",
+        "verb-object"
+      ],
+      "recycledWords": [
+        "爸爸",
+        "妈妈",
+        "家",
+        "人",
+        "叫"
+      ],
+      "evidenceTasksVi": [
+        "Giới thiệu bằng 4–6 câu",
+        "Hỏi tiếp một thông tin"
+      ],
+      "referenceSourceIds": [
+        "integrated-chinese",
+        "npcr"
+      ],
+      "contentStatus": "draft",
+      "hskMappingStatus": "unverified",
+      "releaseChecks": [
+        "lexical_scope_review",
+        "grammar_review",
+        "pinyin_review",
+        "audio_review",
+        "exercise_review",
+        "license_review"
+      ],
+      "assessment": {
+        "pool": "held_out",
+        "seenInPractice": false,
+        "pronunciationScoring": "unavailable_until_calibrated",
+        "passRuleVi": "Giáo viên chốt rubric trước khi phát hành; báo riêng từng kỹ năng và số mẫu."
+      }
+    },
+    {
+      "id": "module:weather",
+      "startDay": 57,
+      "endDay": 63,
+      "titleVi": "Thời tiết và kế hoạch",
+      "prerequisiteModuleIds": [
+        "module:people"
+      ],
+      "canDoVi": [
+        "Hiểu thông tin thời tiết ngắn",
+        "Nói kế hoạch phù hợp"
+      ],
+      "candidateNewWords": [
+        "天气",
+        "热",
+        "冷",
+        "下雨",
+        "去",
+        "很"
+      ],
+      "candidateGrammarIds": [
+        "adjectival-predicate",
+        "plan-xiang"
+      ],
+      "recycledWords": [
+        "想",
+        "今天",
+        "明天"
+      ],
+      "evidenceTasksVi": [
+        "Nghe chọn kế hoạch",
+        "Đáp lời theo tình huống thay đổi"
+      ],
+      "referenceSourceIds": [
+        "mandarin-bean",
+        "developing-chinese"
+      ],
+      "contentStatus": "draft",
+      "hskMappingStatus": "unverified",
+      "releaseChecks": [
+        "lexical_scope_review",
+        "grammar_review",
+        "pinyin_review",
+        "audio_review",
+        "exercise_review",
+        "license_review"
+      ],
+      "assessment": {
+        "pool": "held_out",
+        "seenInPractice": false,
+        "pronunciationScoring": "unavailable_until_calibrated",
+        "passRuleVi": "Giáo viên chốt rubric trước khi phát hành; báo riêng từng kỹ năng và số mẫu."
+      }
+    },
+    {
+      "id": "module:travel",
+      "startDay": 64,
+      "endDay": 70,
+      "titleVi": "Đi lại và hỏi đường",
+      "prerequisiteModuleIds": [
+        "module:weather"
+      ],
+      "canDoVi": [
+        "Hỏi hướng",
+        "Hiểu chỉ dẫn đơn giản"
+      ],
+      "candidateNewWords": [
+        "左边",
+        "右边",
+        "前面",
+        "后面",
+        "车",
+        "走"
+      ],
+      "candidateGrammarIds": [
+        "location-phrases",
+        "direction-sequence"
+      ],
+      "recycledWords": [
+        "在",
+        "哪里",
+        "去"
+      ],
+      "evidenceTasksVi": [
+        "Chỉ đường trên sơ đồ mới",
+        "Nghe rồi nhắc lại ý"
+      ],
+      "referenceSourceIds": [
+        "chinesepod",
+        "pku-coursera"
+      ],
+      "contentStatus": "draft",
+      "hskMappingStatus": "unverified",
+      "releaseChecks": [
+        "lexical_scope_review",
+        "grammar_review",
+        "pinyin_review",
+        "audio_review",
+        "exercise_review",
+        "license_review"
+      ],
+      "assessment": {
+        "pool": "held_out",
+        "seenInPractice": false,
+        "pronunciationScoring": "unavailable_until_calibrated",
+        "passRuleVi": "Giáo viên chốt rubric trước khi phát hành; báo riêng từng kỹ năng và số mẫu."
+      }
+    },
+    {
+      "id": "module:routine",
+      "startDay": 71,
+      "endDay": 77,
+      "titleVi": "Thói quen và trình tự",
+      "prerequisiteModuleIds": [
+        "module:travel"
+      ],
+      "canDoVi": [
+        "Mô tả lịch hằng ngày",
+        "Nối các hoạt động đơn giản"
+      ],
+      "candidateNewWords": [
+        "每天",
+        "起床",
+        "吃饭",
+        "睡觉",
+        "先",
+        "然后"
+      ],
+      "candidateGrammarIds": [
+        "frequency-time",
+        "xian-ranhou"
+      ],
+      "recycledWords": [
+        "点",
+        "学习",
+        "工作"
+      ],
+      "evidenceTasksVi": [
+        "Đọc lịch của người khác",
+        "Viết đoạn ngắn theo thứ tự"
+      ],
+      "referenceSourceIds": [
+        "developing-chinese",
+        "du-chinese"
+      ],
+      "contentStatus": "draft",
+      "hskMappingStatus": "unverified",
+      "releaseChecks": [
+        "lexical_scope_review",
+        "grammar_review",
+        "pinyin_review",
+        "audio_review",
+        "exercise_review",
+        "license_review"
+      ],
+      "assessment": {
+        "pool": "held_out",
+        "seenInPractice": false,
+        "pronunciationScoring": "unavailable_until_calibrated",
+        "passRuleVi": "Giáo viên chốt rubric trước khi phát hành; báo riêng từng kỹ năng và số mẫu."
+      }
+    },
+    {
+      "id": "module:events",
+      "startDay": 78,
+      "endDay": 84,
+      "titleVi": "Sự việc đã làm",
+      "prerequisiteModuleIds": [
+        "module:routine"
+      ],
+      "canDoVi": [
+        "Kể một việc đã hoàn thành",
+        "Phân biệt chưa làm và không muốn làm"
+      ],
+      "candidateNewWords": [
+        "昨天",
+        "了",
+        "没",
+        "看",
+        "电影",
+        "一起"
+      ],
+      "candidateGrammarIds": [
+        "event-le-restricted",
+        "mei-verb"
+      ],
+      "recycledWords": [
+        "不",
+        "想",
+        "去"
+      ],
+      "evidenceTasksVi": [
+        "Nghe xác định việc đã làm",
+        "Kể việc theo hình"
+      ],
+      "referenceSourceIds": [
+        "developing-chinese",
+        "new-hsk-course"
+      ],
+      "contentStatus": "draft",
+      "hskMappingStatus": "unverified",
+      "releaseChecks": [
+        "lexical_scope_review",
+        "grammar_review",
+        "pinyin_review",
+        "audio_review",
+        "exercise_review",
+        "license_review"
+      ],
+      "assessment": {
+        "pool": "held_out",
+        "seenInPractice": false,
+        "pronunciationScoring": "unavailable_until_calibrated",
+        "passRuleVi": "Giáo viên chốt rubric trước khi phát hành; báo riêng từng kỹ năng và số mẫu."
+      }
+    },
+    {
+      "id": "module:transfer",
+      "startDay": 85,
+      "endDay": 90,
+      "titleVi": "Tổng hợp và đánh giá chuyển giao",
+      "prerequisiteModuleIds": [
+        "module:events"
+      ],
+      "canDoVi": [
+        "Hoàn thành nhiệm vụ kết hợp",
+        "Nhận biết điểm cần ôn tiếp"
+      ],
+      "candidateNewWords": [],
+      "candidateGrammarIds": [],
+      "recycledWords": [],
+      "evidenceTasksVi": [
+        "Tự giới thiệu",
+        "Hẹn gặp",
+        "Mua đồ",
+        "Hỏi đường",
+        "Đánh giá theo từng kỹ năng"
+      ],
+      "referenceSourceIds": [
+        "mit-ocw-chinese",
+        "chinesetest-syllabus"
+      ],
+      "contentStatus": "draft",
+      "hskMappingStatus": "unverified",
+      "releaseChecks": [
+        "lexical_scope_review",
+        "grammar_review",
+        "pinyin_review",
+        "audio_review",
+        "exercise_review",
+        "license_review"
+      ],
+      "assessment": {
+        "pool": "held_out",
+        "seenInPractice": false,
+        "pronunciationScoring": "unavailable_until_calibrated",
+        "passRuleVi": "Giáo viên chốt rubric trước khi phát hành; báo riêng từng kỹ năng và số mẫu."
+      }
+    }
+  ],
+  "monthlyAssessmentDays": [
+    28,
+    56,
+    90
+  ],
+  "reviewPolicy": {
+    "engine": "existing_fsrs",
+    "overrideSchedule": false,
+    "keepSkillsSeparate": true,
+    "traceCountsAsMemoryWriting": false,
+    "asrCountsAsPronunciationScore": false,
+    "skippedAudioCountsAsCorrect": false
+  },
+  "rolloutVi": "Hoàn thiện và duyệt ngày 15–28 trước; sau đó mới nhân rộng. File này là blueprint, không phải file LessonSchema."
+}

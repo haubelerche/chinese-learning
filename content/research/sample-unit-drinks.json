@@ -1,0 +1,896 @@
+{
+  "schemaVersion": 1,
+  "id": "research-unit:drinks",
+  "titleVi": "Chọn đồ uống",
+  "status": "draft",
+  "runtimeImport": false,
+  "createdAt": "2026-11-12",
+  "authorship": {
+    "kind": "ai_assisted_original_draft",
+    "sourceTextCopied": false,
+    "humanReviewer": null,
+    "noteVi": "Câu và bài tập do trợ lý soạn trong phiên; cần giáo viên rà. Nguồn tham khảo chỉ định hướng thiết kế, không chứng thực từng câu."
+  },
+  "curriculum": {
+    "moduleId": "module:drinks",
+    "suggestedDay": 15,
+    "prerequisites": [
+      "lesson:d14"
+    ],
+    "examMappingStatus": "unverified",
+    "examItemMappings": []
+  },
+  "estimatedMinutes": 30,
+  "objectivesVi": [
+    "Hỏi và trả lời đồ uống muốn dùng",
+    "Đặt câu hỏi lựa chọn với 还是",
+    "Dùng 一杯 + đồ uống",
+    "Viết nhớ 杯 và 要; nhận diện 请"
+  ],
+  "referenceSourceIds": [
+    "chinese-unlocked",
+    "new-hsk-course",
+    "chinesepod",
+    "hanzi-writer"
+  ],
+  "newWords": [
+    {
+      "zh": "要",
+      "pinyin": "yào",
+      "vi": "muốn/lấy (trong tình huống chọn đồ uống)",
+      "pos": "động từ"
+    },
+    {
+      "zh": "杯",
+      "pinyin": "bēi",
+      "vi": "cốc; đơn vị đếm lượng trong một cốc",
+      "pos": "danh từ/lượng từ"
+    },
+    {
+      "zh": "咖啡",
+      "pinyin": "kāfēi",
+      "vi": "cà phê",
+      "pos": "danh từ"
+    },
+    {
+      "zh": "还是",
+      "pinyin": "háishi",
+      "vi": "hay (nối hai lựa chọn trong câu hỏi này)",
+      "pos": "liên từ",
+      "noteVi": "Chỉ dạy nghĩa lựa chọn ở bài này; nghĩa khác cần mục riêng."
+    },
+    {
+      "zh": "请",
+      "pinyin": "qǐng",
+      "vi": "mời; xin hãy",
+      "pos": "động từ"
+    },
+    {
+      "zh": "谢谢",
+      "pinyin": "xièxie",
+      "vi": "cảm ơn",
+      "pos": "động từ",
+      "noteVi": "Âm tiết thứ hai thường đọc nhẹ."
+    }
+  ],
+  "writingCharacters": [
+    "杯",
+    "要"
+  ],
+  "recognitionCharacters": [
+    "请",
+    "咖",
+    "啡",
+    "谢"
+  ],
+  "recycledWords": [
+    "我",
+    "你",
+    "他",
+    "她",
+    "想",
+    "喝",
+    "什么",
+    "茶",
+    "水",
+    "一",
+    "不",
+    "吗"
+  ],
+  "grammar": [
+    {
+      "id": "gram:research-choice-haishi",
+      "pattern": "A 还是 B？",
+      "explanationVi": "Dùng 还是 để hỏi người nghe chọn A hay B. Trong mẫu lựa chọn trực tiếp của bài này, không thêm 吗 ở cuối.",
+      "exampleSentenceIds": [
+        "sent:research-drinks-s03"
+      ],
+      "commonMistakeVi": "Thêm 吗 vào cuối câu hỏi lựa chọn."
+    },
+    {
+      "id": "gram:research-cup",
+      "pattern": "数词 + 杯 + 饮料",
+      "explanationVi": "Đặt số lượng trước 杯, sau đó là đồ uống: 一杯茶. 杯 trong mẫu này chỉ lượng đồ uống tính theo cốc.",
+      "exampleSentenceIds": [
+        "sent:research-drinks-s04"
+      ]
+    },
+    {
+      "id": "gram:research-yao",
+      "pattern": "主语 + 要 + 宾语",
+      "explanationVi": "Trong tình huống này, 要 dùng để nói món bạn muốn/lấy. 想喝 nhấn mạnh muốn uống. Có thể dùng 请 hoặc 谢谢 để giữ lời nói lịch sự.",
+      "exampleSentenceIds": [
+        "sent:research-drinks-s04",
+        "sent:research-drinks-s09"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "sent:research-drinks-s01",
+      "zh": "你想喝什么？",
+      "pinyin": "nǐ xiǎng hē shénme",
+      "vi": "Bạn muốn uống gì?",
+      "tokens": [
+        "你",
+        "想",
+        "喝",
+        "什么"
+      ],
+      "contentStatus": "draft",
+      "pinyinReviewStatus": "needs_human_review",
+      "audioId": "audio:research-drinks-s01",
+      "pool": "practice"
+    },
+    {
+      "id": "sent:research-drinks-s02",
+      "zh": "我想喝茶。",
+      "pinyin": "wǒ xiǎng hē chá",
+      "vi": "Tôi muốn uống trà.",
+      "tokens": [
+        "我",
+        "想",
+        "喝",
+        "茶"
+      ],
+      "contentStatus": "draft",
+      "pinyinReviewStatus": "needs_human_review",
+      "audioId": "audio:research-drinks-s02",
+      "pool": "practice"
+    },
+    {
+      "id": "sent:research-drinks-s03",
+      "zh": "你要茶还是咖啡？",
+      "pinyin": "nǐ yào chá háishi kāfēi",
+      "vi": "Bạn muốn trà hay cà phê?",
+      "tokens": [
+        "你",
+        "要",
+        "茶",
+        "还是",
+        "咖啡"
+      ],
+      "contentStatus": "draft",
+      "pinyinReviewStatus": "needs_human_review",
+      "audioId": "audio:research-drinks-s03",
+      "pool": "practice"
+    },
+    {
+      "id": "sent:research-drinks-s04",
+      "zh": "我要一杯茶。",
+      "pinyin": "wǒ yào yī bēi chá",
+      "vi": "Tôi muốn một cốc trà.",
+      "tokens": [
+        "我",
+        "要",
+        "一",
+        "杯",
+        "茶"
+      ],
+      "contentStatus": "draft",
+      "pinyinReviewStatus": "needs_human_review",
+      "audioId": "audio:research-drinks-s04",
+      "pool": "practice"
+    },
+    {
+      "id": "sent:research-drinks-s05",
+      "zh": "请喝茶。",
+      "pinyin": "qǐng hē chá",
+      "vi": "Mời uống trà.",
+      "tokens": [
+        "请",
+        "喝",
+        "茶"
+      ],
+      "contentStatus": "draft",
+      "pinyinReviewStatus": "needs_human_review",
+      "audioId": "audio:research-drinks-s05",
+      "pool": "practice"
+    },
+    {
+      "id": "sent:research-drinks-s06",
+      "zh": "谢谢。",
+      "pinyin": "xièxie",
+      "vi": "Cảm ơn.",
+      "tokens": [
+        "谢谢"
+      ],
+      "contentStatus": "draft",
+      "pinyinReviewStatus": "needs_human_review",
+      "audioId": "audio:research-drinks-s06",
+      "pool": "practice"
+    },
+    {
+      "id": "sent:research-drinks-s07",
+      "zh": "我想喝咖啡。",
+      "pinyin": "wǒ xiǎng hē kāfēi",
+      "vi": "Tôi muốn uống cà phê.",
+      "tokens": [
+        "我",
+        "想",
+        "喝",
+        "咖啡"
+      ],
+      "contentStatus": "draft",
+      "pinyinReviewStatus": "needs_human_review",
+      "audioId": "audio:research-drinks-s07",
+      "pool": "practice"
+    },
+    {
+      "id": "sent:research-drinks-s08",
+      "zh": "你要一杯咖啡吗？",
+      "pinyin": "nǐ yào yī bēi kāfēi ma",
+      "vi": "Bạn muốn một cốc cà phê không?",
+      "tokens": [
+        "你",
+        "要",
+        "一",
+        "杯",
+        "咖啡",
+        "吗"
+      ],
+      "contentStatus": "draft",
+      "pinyinReviewStatus": "needs_human_review",
+      "audioId": "audio:research-drinks-s08",
+      "pool": "practice"
+    },
+    {
+      "id": "sent:research-drinks-s09",
+      "zh": "我要一杯咖啡。谢谢。",
+      "pinyin": "wǒ yào yī bēi kāfēi xièxie",
+      "vi": "Tôi muốn một cốc cà phê. Cảm ơn.",
+      "tokens": [
+        "我",
+        "要",
+        "一",
+        "杯",
+        "咖啡",
+        "谢谢"
+      ],
+      "contentStatus": "draft",
+      "pinyinReviewStatus": "needs_human_review",
+      "audioId": "audio:research-drinks-s09",
+      "pool": "practice"
+    },
+    {
+      "id": "sent:research-drinks-s10",
+      "zh": "他想喝咖啡。",
+      "pinyin": "tā xiǎng hē kāfēi",
+      "vi": "Anh ấy muốn uống cà phê.",
+      "tokens": [
+        "他",
+        "想",
+        "喝",
+        "咖啡"
+      ],
+      "contentStatus": "draft",
+      "pinyinReviewStatus": "needs_human_review",
+      "audioId": "audio:research-drinks-s10",
+      "pool": "practice"
+    },
+    {
+      "id": "sent:research-drinks-s11",
+      "zh": "我喝一杯茶，他喝一杯咖啡。",
+      "pinyin": "wǒ hē yī bēi chá tā hē yī bēi kāfēi",
+      "vi": "Tôi uống một cốc trà, anh ấy uống một cốc cà phê.",
+      "tokens": [
+        "我",
+        "喝",
+        "一",
+        "杯",
+        "茶",
+        "他",
+        "喝",
+        "一",
+        "杯",
+        "咖啡"
+      ],
+      "contentStatus": "draft",
+      "pinyinReviewStatus": "needs_human_review",
+      "audioId": "audio:research-drinks-s11",
+      "pool": "practice"
+    },
+    {
+      "id": "sent:research-drinks-s12",
+      "zh": "她要一杯水。她不要茶。",
+      "pinyin": "tā yào yī bēi shuǐ tā bù yào chá",
+      "vi": "Cô ấy muốn một cốc nước. Cô ấy không muốn trà.",
+      "tokens": [
+        "她",
+        "要",
+        "一",
+        "杯",
+        "水",
+        "她",
+        "不",
+        "要",
+        "茶"
+      ],
+      "contentStatus": "draft",
+      "pinyinReviewStatus": "needs_human_review",
+      "audioId": "audio:research-drinks-s12",
+      "pool": "held_out"
+    }
+  ],
+  "pronunciationNotes": [
+    {
+      "target": "一杯",
+      "dictionaryPinyin": "yī bēi",
+      "spokenAs": "yì bēi",
+      "noteVi": "一 trước thanh 1 đọc thanh 4 trong cụm này; không sửa âm từ điển thành một âm cố định cho mọi ngữ cảnh.",
+      "pool": "practice"
+    },
+    {
+      "target": "不要",
+      "dictionaryPinyin": "bù yào",
+      "spokenAs": "bú yào",
+      "noteVi": "不 trước thanh 4 đọc thanh 2; chỉ giải thích mẫu held-out sau khi người học nộp.",
+      "pool": "held_out"
+    }
+  ],
+  "audioAssets": [
+    {
+      "id": "audio:research-drinks-s01",
+      "sentenceId": "sent:research-drinks-s01",
+      "status": "not_recorded",
+      "path": null,
+      "voiceId": null,
+      "isSynthetic": null,
+      "license": null,
+      "reviewedBy": null,
+      "unavailableBehavior": "skip_listening_without_credit"
+    },
+    {
+      "id": "audio:research-drinks-s02",
+      "sentenceId": "sent:research-drinks-s02",
+      "status": "not_recorded",
+      "path": null,
+      "voiceId": null,
+      "isSynthetic": null,
+      "license": null,
+      "reviewedBy": null,
+      "unavailableBehavior": "skip_listening_without_credit"
+    },
+    {
+      "id": "audio:research-drinks-s03",
+      "sentenceId": "sent:research-drinks-s03",
+      "status": "not_recorded",
+      "path": null,
+      "voiceId": null,
+      "isSynthetic": null,
+      "license": null,
+      "reviewedBy": null,
+      "unavailableBehavior": "skip_listening_without_credit"
+    },
+    {
+      "id": "audio:research-drinks-s04",
+      "sentenceId": "sent:research-drinks-s04",
+      "status": "not_recorded",
+      "path": null,
+      "voiceId": null,
+      "isSynthetic": null,
+      "license": null,
+      "reviewedBy": null,
+      "unavailableBehavior": "skip_listening_without_credit"
+    },
+    {
+      "id": "audio:research-drinks-s05",
+      "sentenceId": "sent:research-drinks-s05",
+      "status": "not_recorded",
+      "path": null,
+      "voiceId": null,
+      "isSynthetic": null,
+      "license": null,
+      "reviewedBy": null,
+      "unavailableBehavior": "skip_listening_without_credit"
+    },
+    {
+      "id": "audio:research-drinks-s06",
+      "sentenceId": "sent:research-drinks-s06",
+      "status": "not_recorded",
+      "path": null,
+      "voiceId": null,
+      "isSynthetic": null,
+      "license": null,
+      "reviewedBy": null,
+      "unavailableBehavior": "skip_listening_without_credit"
+    },
+    {
+      "id": "audio:research-drinks-s07",
+      "sentenceId": "sent:research-drinks-s07",
+      "status": "not_recorded",
+      "path": null,
+      "voiceId": null,
+      "isSynthetic": null,
+      "license": null,
+      "reviewedBy": null,
+      "unavailableBehavior": "skip_listening_without_credit"
+    },
+    {
+      "id": "audio:research-drinks-s08",
+      "sentenceId": "sent:research-drinks-s08",
+      "status": "not_recorded",
+      "path": null,
+      "voiceId": null,
+      "isSynthetic": null,
+      "license": null,
+      "reviewedBy": null,
+      "unavailableBehavior": "skip_listening_without_credit"
+    },
+    {
+      "id": "audio:research-drinks-s09",
+      "sentenceId": "sent:research-drinks-s09",
+      "status": "not_recorded",
+      "path": null,
+      "voiceId": null,
+      "isSynthetic": null,
+      "license": null,
+      "reviewedBy": null,
+      "unavailableBehavior": "skip_listening_without_credit"
+    },
+    {
+      "id": "audio:research-drinks-s10",
+      "sentenceId": "sent:research-drinks-s10",
+      "status": "not_recorded",
+      "path": null,
+      "voiceId": null,
+      "isSynthetic": null,
+      "license": null,
+      "reviewedBy": null,
+      "unavailableBehavior": "skip_listening_without_credit"
+    },
+    {
+      "id": "audio:research-drinks-s11",
+      "sentenceId": "sent:research-drinks-s11",
+      "status": "not_recorded",
+      "path": null,
+      "voiceId": null,
+      "isSynthetic": null,
+      "license": null,
+      "reviewedBy": null,
+      "unavailableBehavior": "skip_listening_without_credit"
+    },
+    {
+      "id": "audio:research-drinks-s12",
+      "sentenceId": "sent:research-drinks-s12",
+      "status": "not_recorded",
+      "path": null,
+      "voiceId": null,
+      "isSynthetic": null,
+      "license": null,
+      "reviewedBy": null,
+      "unavailableBehavior": "skip_listening_without_credit"
+    }
+  ],
+  "dialogue": {
+    "id": "dialogue:drinks",
+    "turns": [
+      {
+        "speaker": "host",
+        "sentenceId": "sent:research-drinks-s01"
+      },
+      {
+        "speaker": "guest",
+        "sentenceId": "sent:research-drinks-s07"
+      },
+      {
+        "speaker": "host",
+        "sentenceId": "sent:research-drinks-s08"
+      },
+      {
+        "speaker": "guest",
+        "sentenceId": "sent:research-drinks-s09"
+      }
+    ]
+  },
+  "reading": {
+    "sentenceIds": [
+      "sent:research-drinks-s02",
+      "sent:research-drinks-s10",
+      "sent:research-drinks-s11"
+    ]
+  },
+  "exercises": [
+    {
+      "pool": "practice",
+      "contentStatus": "draft",
+      "id": "ex:drinks-01",
+      "type": "meaning_choose",
+      "targetSkill": "meaning",
+      "promptVi": "Trong lời mời đồ uống, 咖啡 nghĩa là gì?",
+      "options": [
+        "cà phê",
+        "trà",
+        "nước"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "pool": "practice",
+      "contentStatus": "draft",
+      "id": "ex:drinks-02",
+      "type": "reading_choose",
+      "targetSkill": "reading",
+      "promptVi": "Chọn cách đọc của 杯.",
+      "options": [
+        "bēi",
+        "bèi",
+        "pēi"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "pool": "practice",
+      "contentStatus": "draft",
+      "id": "ex:drinks-03",
+      "type": "listening_meaning",
+      "targetSkill": "listening",
+      "sentenceIds": [
+        "sent:research-drinks-s03"
+      ],
+      "promptVi": "Người nói đang hỏi bạn chọn giữa hai đồ uống nào?",
+      "options": [
+        "trà và cà phê",
+        "nước và trà",
+        "nước và cà phê"
+      ],
+      "answerIndex": 0,
+      "hideTranscriptUntilSubmit": true,
+      "skipWithoutAudio": true
+    },
+    {
+      "pool": "practice",
+      "contentStatus": "draft",
+      "id": "ex:drinks-04",
+      "type": "listening_quantity",
+      "targetSkill": "listening",
+      "sentenceIds": [
+        "sent:research-drinks-s04"
+      ],
+      "promptVi": "Người nói muốn bao nhiêu cốc trà?",
+      "options": [
+        "một",
+        "hai",
+        "ba"
+      ],
+      "answerIndex": 0,
+      "hideTranscriptUntilSubmit": true,
+      "skipWithoutAudio": true
+    },
+    {
+      "pool": "practice",
+      "contentStatus": "draft",
+      "id": "ex:drinks-05",
+      "type": "sentence_order",
+      "targetSkill": "usage",
+      "sentenceIds": [
+        "sent:research-drinks-s03"
+      ],
+      "promptVi": "Ghép câu hỏi lựa chọn: Bạn muốn trà hay cà phê?",
+      "tiles": [
+        "咖啡",
+        "还是",
+        "你",
+        "茶",
+        "要"
+      ],
+      "answerZh": "你要茶还是咖啡？",
+      "hints": [
+        {
+          "level": 1,
+          "textVi": "Trong câu hỏi lựa chọn, đặt từ nối giữa hai phương án."
+        }
+      ]
+    },
+    {
+      "pool": "practice",
+      "contentStatus": "draft",
+      "id": "ex:drinks-06",
+      "type": "cloze",
+      "targetSkill": "usage",
+      "promptVi": "Điền vào câu “Tôi muốn một cốc trà”: 我要一___茶。",
+      "options": [
+        "杯",
+        "喝",
+        "吗"
+      ],
+      "answerIndex": 0,
+      "hints": [
+        {
+          "level": 1,
+          "textVi": "Chỗ trống là đơn vị dùng để đếm lượng đồ uống."
+        }
+      ]
+    },
+    {
+      "pool": "practice",
+      "contentStatus": "draft",
+      "id": "ex:drinks-07",
+      "type": "choice_question",
+      "targetSkill": "usage",
+      "promptVi": "Chọn câu hỏi “Bạn muốn trà hay cà phê?”",
+      "options": [
+        "你要茶还是咖啡？",
+        "你要茶还是咖啡吗？"
+      ],
+      "answerIndex": 0,
+      "feedbackVi": "Mẫu câu hỏi lựa chọn này dùng 还是 giữa hai phương án, không thêm 吗 ở cuối."
+    },
+    {
+      "pool": "practice",
+      "contentStatus": "draft",
+      "id": "ex:drinks-08",
+      "type": "character_trace",
+      "targetSkill": "writing",
+      "targetCharacter": "杯",
+      "promptVi": "Theo mẫu nét để làm quen chữ 杯.",
+      "countsAsMemory": false,
+      "updatesMastery": false
+    },
+    {
+      "pool": "practice",
+      "contentStatus": "draft",
+      "id": "ex:drinks-09",
+      "type": "character_memory",
+      "targetSkill": "writing",
+      "targetCharacter": "杯",
+      "promptVi": "Viết từ trí nhớ chữ chỉ đơn vị “cốc” trong một cốc trà.",
+      "showModel": false,
+      "revealAfterSubmit": true,
+      "evaluation": "self_comparison",
+      "countsAsMemory": true
+    },
+    {
+      "pool": "practice",
+      "contentStatus": "draft",
+      "id": "ex:drinks-10",
+      "type": "character_memory",
+      "targetSkill": "writing",
+      "targetCharacter": "要",
+      "promptVi": "Viết từ trí nhớ chữ “muốn/lấy” vừa học.",
+      "showModel": false,
+      "revealAfterSubmit": true,
+      "evaluation": "self_comparison",
+      "countsAsMemory": true
+    },
+    {
+      "pool": "practice",
+      "contentStatus": "draft",
+      "id": "ex:drinks-11",
+      "type": "reading_comprehension",
+      "targetSkill": "reading",
+      "sentenceIds": [
+        "sent:research-drinks-s02",
+        "sent:research-drinks-s10",
+        "sent:research-drinks-s11"
+      ],
+      "promptVi": "Người kể uống gì?",
+      "options": [
+        "một cốc trà",
+        "một cốc cà phê",
+        "một cốc nước"
+      ],
+      "answerIndex": 0,
+      "showPinyin": false
+    },
+    {
+      "pool": "practice",
+      "contentStatus": "draft",
+      "id": "ex:drinks-12",
+      "type": "free_sentence",
+      "targetSkill": "usage",
+      "promptVi": "Bạn muốn một cốc cà phê. Viết một câu để nói ý đó.",
+      "sampleAnswersZh": [
+        "我要一杯咖啡。",
+        "我想喝一杯咖啡。"
+      ],
+      "rubricId": "rubric:drinks-writing",
+      "exactMatchOnly": false
+    },
+    {
+      "pool": "practice",
+      "contentStatus": "draft",
+      "id": "ex:drinks-13",
+      "type": "shadowing",
+      "targetSkill": "speaking",
+      "sentenceIds": [
+        "sent:research-drinks-s04"
+      ],
+      "promptVi": "Nghe, nhại lại, rồi thu âm và nghe đối chiếu.",
+      "tipVi": "Pinyin từ điển của 一 là yī; trước 杯 bēi, 一 trong câu này đọc yì.",
+      "pronunciationScore": null,
+      "updatesMastery": false,
+      "skipWithoutAudio": true
+    },
+    {
+      "pool": "practice",
+      "contentStatus": "draft",
+      "id": "ex:drinks-14",
+      "type": "spoken_response",
+      "targetSkill": "speaking",
+      "sentenceIds": [
+        "sent:research-drinks-s03"
+      ],
+      "promptVi": "Nghe câu hỏi và trả lời bằng đồ uống bạn chọn.",
+      "sampleAnswersZh": [
+        "我要茶。",
+        "我要咖啡。"
+      ],
+      "rubricId": "rubric:drinks-speaking",
+      "exactMatchOnly": false,
+      "asrIsContentEvidenceOnly": true
+    },
+    {
+      "pool": "practice",
+      "contentStatus": "draft",
+      "id": "ex:drinks-15",
+      "type": "roleplay",
+      "targetSkill": "speaking",
+      "scenarioId": "scenario:drinks",
+      "promptVi": "Bạn là khách. Hỏi/chọn đồ uống, xác nhận số lượng và cảm ơn.",
+      "rubricId": "rubric:drinks-speaking",
+      "updatesMastery": false
+    },
+    {
+      "pool": "practice",
+      "contentStatus": "draft",
+      "id": "ex:drinks-16",
+      "type": "delayed_recall",
+      "targetSkill": "meaning",
+      "promptVi": "Nhớ lại từ “cà phê” khi không có đáp án mẫu.",
+      "acceptedZh": [
+        "咖啡"
+      ],
+      "schedule": "existing_fsrs",
+      "fixedDayOverride": false
+    },
+    {
+      "pool": "held_out",
+      "contentStatus": "draft",
+      "id": "ex:drinks-17",
+      "type": "listening_comprehension",
+      "targetSkill": "listening",
+      "sentenceIds": [
+        "sent:research-drinks-s12"
+      ],
+      "promptVi": "Người trong bản nghe muốn uống gì?",
+      "options": [
+        "nước",
+        "trà",
+        "cà phê"
+      ],
+      "answerIndex": 0,
+      "hideTranscriptUntilSubmit": true,
+      "skipWithoutAudio": true
+    },
+    {
+      "pool": "held_out",
+      "contentStatus": "draft",
+      "id": "ex:drinks-18",
+      "type": "transfer_written_response",
+      "targetSkill": "usage",
+      "promptVi": "Một người mời bạn trà, nhưng bạn muốn nước. Viết câu thể hiện cả hai ý.",
+      "sampleAnswersZh": [
+        "我不要茶，我要水。",
+        "我不想喝茶，我想喝水。"
+      ],
+      "rubricId": "rubric:drinks-writing",
+      "exactMatchOnly": false
+    }
+  ],
+  "scenario": {
+    "id": "scenario:drinks",
+    "roles": [
+      "host",
+      "guest"
+    ],
+    "goalVi": "Chọn đồ uống, xác nhận một cốc và cảm ơn.",
+    "allowedWords": [
+      "我",
+      "你",
+      "他",
+      "她",
+      "想",
+      "喝",
+      "什么",
+      "茶",
+      "水",
+      "一",
+      "不",
+      "吗",
+      "要",
+      "杯",
+      "咖啡",
+      "还是",
+      "请",
+      "谢谢"
+    ],
+    "maxAssistantHanziPerTurn": 24,
+    "maxTurns": 6,
+    "states": [
+      "ask_preference",
+      "confirm_quantity",
+      "serve",
+      "close"
+    ],
+    "fallbackSentenceIds": [
+      "sent:research-drinks-s01",
+      "sent:research-drinks-s08",
+      "sent:research-drinks-s05"
+    ],
+    "postcheckVi": "Kiểm lựa chọn thực tế trước khi dùng câu fallback; không phục vụ trà nếu người học đã chọn cà phê. Bất kỳ câu mới phải kiểm token/sense.",
+    "writesReviewCards": false,
+    "pronunciationAssessment": "unavailable"
+  },
+  "rubrics": [
+    {
+      "id": "rubric:drinks-writing",
+      "dimensions": [
+        {
+          "id": "intent",
+          "max": 2,
+          "descriptionVi": "2: truyền đạt đầy đủ ý; 1: hiểu được một phần; 0: chưa truyền đạt."
+        },
+        {
+          "id": "word_order",
+          "max": 2,
+          "descriptionVi": "2: trật tự đúng; 1: một lỗi nhỏ vẫn hiểu; 0: cần xây lại câu."
+        },
+        {
+          "id": "target_pattern",
+          "max": 2,
+          "descriptionVi": "2: dùng đúng mẫu mục tiêu của bài tập; 1: hiểu ý nhưng chưa dùng được mẫu; 0: chưa dùng được."
+        }
+      ],
+      "useVi": "Phản hồi theo từng tiêu chí, không xem ví dụ đáp án là đáp án duy nhất.",
+      "updatesMastery": false
+    },
+    {
+      "id": "rubric:drinks-speaking",
+      "dimensions": [
+        {
+          "id": "task_completion",
+          "max": 2,
+          "descriptionVi": "2: chọn và xác nhận đồ uống; 1: làm được một phần; 0: chưa hoàn thành."
+        },
+        {
+          "id": "response_relevance",
+          "max": 2,
+          "descriptionVi": "2: trả lời đúng điều được hỏi; 1: cần hỏi lại; 0: chưa hiểu."
+        }
+      ],
+      "pronunciationScore": null,
+      "evaluator": "human_or_labelled_self_review",
+      "useVi": "ASR chỉ hỗ trợ nhận nội dung; thiếu bản thu/chấm chuyên môn thì không kết luận phát âm.",
+      "updatesMastery": false
+    }
+  ],
+  "releaseRequirements": [
+    "Giáo viên rà nghĩa Việt và độ tự nhiên của mọi câu.",
+    "Rà Pinyin và cách đọc thực tế, nhất là 一/不/还是/谢谢.",
+    "Tạo và nghe duyệt audio; hiện chưa có bản thu.",
+    "Đối chiếu thứ tự nét và độ phù hợp viết tay.",
+    "Tách pool held_out khỏi prompt và bài luyện.",
+    "Triển khai adapter schema/content-pack trước khi nhập; đây không phải LessonSchema hiện tại."
+  ]
+}

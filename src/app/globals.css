@@ -1,0 +1,121 @@
+@import "tailwindcss";
+@import "@fontsource/be-vietnam-pro/400.css";
+@import "@fontsource/be-vietnam-pro/500.css";
+@import "@fontsource/be-vietnam-pro/600.css";
+@import "@fontsource/be-vietnam-pro/700.css";
+
+/* Bảng màu "giấy luyện chữ": nền xanh ngọc nhạt, mực xanh đen, ngọc bích làm màu hành động. */
+:root {
+  --paper: #eef2ec;
+  --sheet: #f8faf6;
+  --ink: #1e2a2f;
+  --ink-soft: #4b5a5f;
+  --grid: #c9d3cb;
+  --jade: #2f6f62;
+  --jade-soft: #dbe9e3;
+  --indigo: #3b4c8a;
+  --ochre: #9a6b16;
+  --ochre-soft: #f3e7cc;
+  --wrong: #a33a3a;
+  --wrong-soft: #f4dede;
+  --right: #2f6f62;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #141b1d;
+    --sheet: #1b2427;
+    --ink: #e4ece6;
+    --ink-soft: #a8b6b0;
+    --grid: #33413f;
+    --jade: #6fb5a3;
+    --jade-soft: #1f3631;
+    --indigo: #9aa9e6;
+    --ochre: #e0b45e;
+    --ochre-soft: #3a2f18;
+    --wrong: #e58a8a;
+    --wrong-soft: #3d2222;
+    --right: #6fb5a3;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #141b1d;
+  --sheet: #1b2427;
+  --ink: #e4ece6;
+  --ink-soft: #a8b6b0;
+  --grid: #33413f;
+  --jade: #6fb5a3;
+  --jade-soft: #1f3631;
+  --indigo: #9aa9e6;
+  --ochre: #e0b45e;
+  --ochre-soft: #3a2f18;
+  --wrong: #e58a8a;
+  --wrong-soft: #3d2222;
+  --right: #6fb5a3;
+}
+
+@theme {
+  --color-paper: var(--paper);
+  --color-sheet: var(--sheet);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-grid: var(--grid);
+  --color-jade: var(--jade);
+  --color-jade-soft: var(--jade-soft);
+  --color-indigo: var(--indigo);
+  --color-ochre: var(--ochre);
+  --color-ochre-soft: var(--ochre-soft);
+  --color-wrong: var(--wrong);
+  --color-wrong-soft: var(--wrong-soft);
+  --font-sans: "Be Vietnam Pro", system-ui, sans-serif;
+  --font-han: "KaiTi", "STKaiti", "Kaiti SC", "AR PL UKai CN", "Noto Serif SC", "Source Han Serif SC", "SimSun", serif;
+  --font-hanui: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", "Noto Sans CJK SC", sans-serif;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.55;
+  min-height: 100dvh;
+}
+:focus-visible {
+  outline: 3px solid var(--indigo);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Ô chữ 米字格 — yếu tố đặc trưng duy nhất */
+.mizige {
+  position: relative;
+  background:
+    linear-gradient(to right, transparent calc(50% - 0.5px), var(--grid) calc(50% - 0.5px), var(--grid) calc(50% + 0.5px), transparent calc(50% + 0.5px)),
+    linear-gradient(to bottom, transparent calc(50% - 0.5px), var(--grid) calc(50% - 0.5px), var(--grid) calc(50% + 0.5px), transparent calc(50% + 0.5px)),
+    linear-gradient(45deg, transparent calc(50% - 0.5px), color-mix(in srgb, var(--grid) 60%, transparent) calc(50% - 0.5px), color-mix(in srgb, var(--grid) 60%, transparent) calc(50% + 0.5px), transparent calc(50% + 0.5px)),
+    linear-gradient(-45deg, transparent calc(50% - 0.5px), color-mix(in srgb, var(--grid) 60%, transparent) calc(50% - 0.5px), color-mix(in srgb, var(--grid) 60%, transparent) calc(50% + 0.5px), transparent calc(50% + 0.5px)),
+    var(--sheet);
+  border: 2px solid var(--jade);
+}
+.han {
+  font-family: var(--font-han);
+}
+.hanui {
+  font-family: var(--font-hanui);
+}
+ruby rt {
+  font-family: var(--font-sans);
+  font-size: 0.42em;
+  color: var(--ink-soft);
+  letter-spacing: 0.02em;
+}

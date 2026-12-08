@@ -1,0 +1,10 @@
+{
+  "name": "Học chữ Hán",
+  "short_name": "Chữ Hán",
+  "start_url": "/today",
+  "display": "standalone",
+  "background_color": "#eef2ec",
+  "theme_color": "#2f6f62",
+  "lang": "vi",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

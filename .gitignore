@@ -1,0 +1,22 @@
+node_modules/
+.next/
+out/
+coverage/
+playwright-report/
+test-results/
+data/
+.env
+.env.local
+.env.*.local
+*.log
+services/speech/.venv/
+services/speech/models/
+evals/results/*.raw.json
+.DS_Store
+
+# dữ liệu test cục bộ
+data/e2e/
+data/smoke/
+next-env.d.ts
+*.tsbuildinfo
+content/raw/unihan/*.txt

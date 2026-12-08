@@ -1,0 +1,336 @@
+{
+  "sha256": "4a558d0fe2d055a30391a2a07030fbc25677f7f6cea115c55d323c100845d5b3",
+  "words": 1000,
+  "missing": [
+    "您好",
+    "鸭蛋",
+    "好的",
+    "不知道"
+  ],
+  "readingReview": [
+    {
+      "word": "大人",
+      "wanted": "dàrén",
+      "selected": "dà ren",
+      "row": "大人 大人 [da4 ren5] /adult/grownup/title of respect toward superiors/"
+    },
+    {
+      "word": "事情",
+      "wanted": "shì qíng",
+      "selected": "shì qing",
+      "row": "事情 事情 [shi4 qing5] /affair; matter; thing; business/CL:件[jian4],樁|桩[zhuang1]/"
+    },
+    {
+      "word": "裤子",
+      "wanted": "kù zǐ",
+      "selected": "kù zi",
+      "row": "褲子 裤子 [ku4 zi5] /trousers; pants/CL:條|条[tiao2]/"
+    },
+    {
+      "word": "不客气",
+      "wanted": "bù kè qì",
+      "selected": "bù kè qi",
+      "row": "不客氣 不客气 [bu4 ke4 qi5] /you're welcome/don't mention it/impolite/rude/blunt/"
+    },
+    {
+      "word": "裙子",
+      "wanted": "qún zǐ",
+      "selected": "qún zi",
+      "row": "裙子 裙子 [qun2 zi5] /skirt/CL:條|条[tiao2]/"
+    },
+    {
+      "word": "眼睛",
+      "wanted": "yǎn jīng",
+      "selected": "yǎn jing",
+      "row": "眼睛 眼睛 [yan3 jing5] /eye/CL:隻|只[zhi1],雙|双[shuang1]/"
+    },
+    {
+      "word": "对不起",
+      "wanted": "duì bù qǐ",
+      "selected": "duì bu qǐ",
+      "row": "對不起 对不起 [dui4 bu5 qi3] /I'm sorry; excuse me; I beg your pardon/to let (sb) down; to disappoint/"
+    },
+    {
+      "word": "那里",
+      "wanted": "nà lǐ",
+      "selected": "nà li",
+      "row": "那裏 那里 [na4 li5] /there; that place/"
+    },
+    {
+      "word": "没关系",
+      "wanted": "méi guān xì",
+      "selected": "méi guān xi",
+      "row": "沒關係 没关系 [mei2 guan1 xi5] /it doesn't matter/"
+    },
+    {
+      "word": "这儿",
+      "wanted": "zhè ér",
+      "selected": "zhè r",
+      "row": "這兒 这儿 [zhe4 r5] /here/"
+    },
+    {
+      "word": "饺子",
+      "wanted": "jiǎo zǐ",
+      "selected": "jiǎo zi",
+      "row": "餃子 饺子 [jiao3 zi5] /dumpling/pot-sticker/CL:個|个[ge4],隻|只[zhi1]/"
+    },
+    {
+      "word": "那儿",
+      "wanted": "nà ér",
+      "selected": "nà r",
+      "row": "那兒 那儿 [na4 r5] /there/"
+    },
+    {
+      "word": "包子",
+      "wanted": "bāo zǐ",
+      "selected": "bāo zi",
+      "row": "包子 包子 [bao1 zi5] /baozi; bao (steamed stuffed bun)/"
+    },
+    {
+      "word": "意思",
+      "wanted": "yì sī",
+      "selected": "yì si",
+      "row": "意思 意思 [yi4 si5] /idea/opinion/meaning/wish/desire/interest/fun/token of appreciation, affection etc/CL:個|个[ge4]/to give as a small token/to do sth as a gesture of goodwill etc/"
+    },
+    {
+      "word": "价钱",
+      "wanted": "jià qián",
+      "selected": "jià qian",
+      "row": "價錢 价钱 [jia4 qian5] /price/"
+    },
+    {
+      "word": "早上好",
+      "wanted": "zǎo shàng hǎo",
+      "selected": "zǎo shang hǎo",
+      "row": "早上好 早上好 [zao3 shang5 hao3] /Good morning!/"
+    },
+    {
+      "word": "学生",
+      "wanted": "xué shēng",
+      "selected": "xué sheng",
+      "row": "學生 学生 [xue2 sheng5] /student/schoolchild/"
+    },
+    {
+      "word": "别人",
+      "wanted": "bié rén",
+      "selected": "bié ren",
+      "row": "別人 别人 [bie2 ren5] /other people; others; other person/"
+    },
+    {
+      "word": "好久不见",
+      "wanted": "hǎo jiǔ bù jiàn",
+      "selected": "hǎo jiǔ bu jiàn",
+      "row": "好久不見 好久不见 [hao3 jiu3 bu5 jian4] /long time no see/"
+    },
+    {
+      "word": "窗户",
+      "wanted": "chuāng hù",
+      "selected": "chuāng hu",
+      "row": "窗戶 窗户 [chuang1 hu5] /window/CL:個|个[ge4],扇[shan4]/"
+    },
+    {
+      "word": "鞋子",
+      "wanted": "xié zǐ",
+      "selected": "xié zi",
+      "row": "鞋子 鞋子 [xie2 zi5] /shoe/"
+    },
+    {
+      "word": "护士",
+      "wanted": "hù shì",
+      "selected": "hù shi",
+      "row": "護士 护士 [hu4 shi5] /nurse/"
+    },
+    {
+      "word": "关系",
+      "wanted": "guān xì",
+      "selected": "guān xi",
+      "row": "關係 关系 [guan1 xi5] /relation; relationship; connection/to concern; to involve; to affect/guanxi (personal connections)/"
+    },
+    {
+      "word": "肚子",
+      "wanted": "dù zǐ",
+      "selected": "dù zi",
+      "row": "肚子 肚子 [du4 zi5] /belly/abdomen/stomach/CL:個|个[ge4]/"
+    },
+    {
+      "word": "谁",
+      "wanted": "shuí",
+      "selected": "shéi",
+      "row": "誰 谁 [shei2] /who/also pr. [shui2]/"
+    },
+    {
+      "word": "清楚",
+      "wanted": "qīng chǔ",
+      "selected": "qīng chu",
+      "row": "清楚 清楚 [qing1 chu5] /clear/distinct/to understand thoroughly/to be clear about/"
+    },
+    {
+      "word": "戒指",
+      "wanted": "jiè zhǐ",
+      "selected": "jiè zhi",
+      "row": "戒指 戒指 [jie4 zhi5] /(finger) ring/"
+    },
+    {
+      "word": "心脏",
+      "wanted": "xīn zāng",
+      "selected": "xīn zàng",
+      "row": "心臟 心脏 [xin1 zang4] /heart/CL:顆|颗[ke1],個|个[ge4]/"
+    },
+    {
+      "word": "哪儿",
+      "wanted": "nǎ ér",
+      "selected": "nǎ r",
+      "row": "哪兒 哪儿 [na3 r5] /where?/wherever; anywhere; somewhere/(used in rhetorical questions) how can ...?; how could ...?/"
+    },
+    {
+      "word": "朋友",
+      "wanted": "péng yǒu",
+      "selected": "péng you",
+      "row": "朋友 朋友 [peng2 you5] /friend/CL:個|个[ge4],位[wei4]/"
+    },
+    {
+      "word": "太阳",
+      "wanted": "tài yáng",
+      "selected": "tài yang",
+      "row": "太陽 太阳 [tai4 yang5] /sun/sunlight; sunshine/temple (on the side of the human head) (abbr. for 太陽穴|太阳穴[tai4 yang2 xue2])/"
+    },
+    {
+      "word": "记住",
+      "wanted": "jì zhù",
+      "selected": "jì zhu",
+      "row": "記住 记住 [ji4 zhu5] /to remember/to bear in mind/to learn by heart/"
+    },
+    {
+      "word": "月亮",
+      "wanted": "yuè liàng",
+      "selected": "yuè liang",
+      "row": "月亮 月亮 [yue4 liang5] /the moon/"
+    },
+    {
+      "word": "星星",
+      "wanted": "xīng xīng",
+      "selected": "xīng xing",
+      "row": "星星 星星 [xing1 xing5] /(coll.) a star; the stars in the sky/"
+    },
+    {
+      "word": "早上",
+      "wanted": "zǎo shàng",
+      "selected": "zǎo shang",
+      "row": "早上 早上 [zao3 shang5] /early morning/CL:個|个[ge4]/"
+    },
+    {
+      "word": "麻烦",
+      "wanted": "má fán",
+      "selected": "má fan",
+      "row": "麻煩 麻烦 [ma2 fan5] /trouble; inconvenience/inconvenient; troublesome; annoying/to bother sb; to put sb to trouble/"
+    },
+    {
+      "word": "后面",
+      "wanted": "hòu miàn",
+      "selected": "hòu mian",
+      "row": "後面 后面 [hou4 mian5] /the back; the rear; the last bit/behind; near the end; at the back/later; afterwards/"
+    },
+    {
+      "word": "消息",
+      "wanted": "xiāo xī",
+      "selected": "xiāo xi",
+      "row": "消息 消息 [xiao1 xi5] /(piece of) news; information/message/CL:條|条[tiao2]/"
+    },
+    {
+      "word": "晚上",
+      "wanted": "wǎn shàng",
+      "selected": "wǎn shang",
+      "row": "晚上 晚上 [wan3 shang5] /evening/night/CL:個|个[ge4]/in the evening/"
+    },
+    {
+      "word": "左边",
+      "wanted": "zuǒ biān",
+      "selected": "zuǒ bian",
+      "row": "左邊 左边 [zuo3 bian5] /left/the left side/to the left of/"
+    },
+    {
+      "word": "橙子",
+      "wanted": "chéng zǐ",
+      "selected": "chéng zi",
+      "row": "橙子 橙子 [cheng2 zi5] /orange/"
+    },
+    {
+      "word": "夜里",
+      "wanted": "yè lǐ",
+      "selected": "yè li",
+      "row": "夜裡 夜里 [ye4 li5] /during the night/at night/nighttime/"
+    },
+    {
+      "word": "右边",
+      "wanted": "yòu biān",
+      "selected": "yòu bian",
+      "row": "右邊 右边 [you4 bian5] /right side/right, to the right/"
+    },
+    {
+      "word": "回来",
+      "wanted": "huí lái",
+      "selected": "huí lai",
+      "row": "回來 回来 [hui2 lai5] /to return; to come back/"
+    },
+    {
+      "word": "葡萄",
+      "wanted": "pú táo",
+      "selected": "pú tao",
+      "row": "葡萄 葡萄 [pu2 tao5] /grape/"
+    },
+    {
+      "word": "勺子",
+      "wanted": "sháo zǐ",
+      "selected": "sháo zi",
+      "row": "勺子 勺子 [shao2 zi5] /spoon; ladle/CL:把[ba3]/"
+    },
+    {
+      "word": "位置",
+      "wanted": "wèi zhì",
+      "selected": "wèi zhi",
+      "row": "位置 位置 [wei4 zhi5] /position; location; seat/"
+    },
+    {
+      "word": "舒服",
+      "wanted": "shū fú",
+      "selected": "shū fu",
+      "row": "舒服 舒服 [shu1 fu5] /comfortable/feeling well/"
+    },
+    {
+      "word": "热闹",
+      "wanted": "rè nào",
+      "selected": "rè nao",
+      "row": "熱鬧 热闹 [re4 nao5] /lively; bustling; full of activity/to make things lively; to have a good time/a scene of bustling activity; excitement/"
+    },
+    {
+      "word": "下载",
+      "wanted": "xià zài",
+      "selected": "xià zǎi",
+      "row": "下載 下载 [xia4 zai3] /to download/also pr. [xia4zai4]/"
+    },
+    {
+      "word": "照顾",
+      "wanted": "zhào gù",
+      "selected": "zhào gu",
+      "row": "照顧 照顾 [zhao4 gu5] /to take care of/to show consideration/to attend to/to look after/"
+    },
+    {
+      "word": "真是",
+      "wanted": "zhēn shì",
+      "selected": "zhēn shi",
+      "row": "真是 真是 [zhen1 shi5] /indeed; truly/(coll.) (used to express disapproval, annoyance etc)/"
+    },
+    {
+      "word": "收拾",
+      "wanted": "shōu shí",
+      "selected": "shōu shi",
+      "row": "收拾 收拾 [shou1 shi5] /to put in order/to tidy up/to pack/to repair/(coll.) to sort sb out/to fix sb/"
+    },
+    {
+      "word": "洗发水",
+      "wanted": "xǐ fā shuǐ",
+      "selected": "xǐ fà shuǐ",
+      "row": "洗髮水 洗发水 [xi3 fa4 shui3] /shampoo (liquid)/"
+    }
+  ]
+}

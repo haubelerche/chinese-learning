@@ -1,0 +1,339 @@
+[
+  {
+    "id": "lesson:d01", "day": 1, "titleVi": "Làm quen âm tiết, thanh điệu và nét ngang",
+    "objectivesVi": ["Hiểu âm tiết gồm thanh mẫu + vận mẫu + thanh điệu", "Nghe và nhận ra 4 thanh", "Viết 一 二 三"],
+    "estimatedMinutes": 25,
+    "intro": [
+      { "key": "d01-i1", "titleVi": "Bạn chưa cần biết gì cả",
+        "bodyVi": ["Tiếng Trung phổ thông ghi âm bằng Pinyin: chữ Latinh kèm dấu thanh.", "Mỗi âm tiết = thanh mẫu (phụ âm đầu) + vận mẫu (vần) + thanh điệu. Ví dụ: mā = m + a + thanh 1.", "Hôm nay mình chỉ nghe và làm quen. Mọi bài đều có thể bấm nghe lại."] },
+      { "key": "d01-i2", "titleVi": "Bốn thanh điệu và thanh nhẹ",
+        "bodyVi": ["Thanh 1 (ā): cao và bằng, giữ cao suốt. Cao hơn thanh ngang tiếng Việt.", "Thanh 2 (á): đi lên đều từ giữa lên cao. Gần thanh sắc nhưng lên từ từ.", "Thanh 3 (ǎ): xuống thấp rồi (nếu đứng cuối) đi lên. Trong lời nói thường chỉ giữ phần thấp.", "Thanh 4 (à): rơi mạnh từ cao xuống thấp, dứt khoát.", "Thanh nhẹ (a): ngắn và nhẹ, không có dấu.", "So sánh với tiếng Việt chỉ là gần giống, không giống hệt. Hãy tin vào tai của bạn."],
+        "examples": [
+          { "hanzi": "妈", "pinyin": "mā", "vi": "mẹ" }, { "hanzi": "麻", "pinyin": "má", "vi": "cây gai" },
+          { "hanzi": "马", "pinyin": "mǎ", "vi": "con ngựa" }, { "hanzi": "骂", "pinyin": "mà", "vi": "mắng" },
+          { "hanzi": "吗", "pinyin": "ma", "vi": "trợ từ hỏi" }] },
+      { "key": "d01-i3", "titleVi": "Sáu nguyên âm đơn",
+        "bodyVi": ["a: như “a” tiếng Việt, mở miệng rộng.", "o: gần “ô” rồi hơi chuyển về “ua”.", "e: gần “ơ” chuyển về “ưa”, không phải “e” tiếng Việt.", "i: như “i”.", "u: như “u”, tròn môi.", "ü: lưỡi như khi nói “i”, môi tròn như khi nói “u”."],
+        "examples": [
+          { "hanzi": "饿", "pinyin": "è", "vi": "đói" }, { "hanzi": "衣", "pinyin": "yī", "vi": "áo" },
+          { "hanzi": "屋", "pinyin": "wū", "vi": "nhà" }, { "hanzi": "鱼", "pinyin": "yú", "vi": "cá" }] },
+      { "key": "d01-i4", "titleVi": "Nét đầu tiên: nét ngang",
+        "bodyVi": ["Nét ngang (横) viết từ trái sang phải.", "Quy tắc chung: trên trước, dưới sau; trái trước, phải sau.", "一 có 1 nét, 二 có 2 nét, 三 có 3 nét. Viết từ trên xuống."] }
+    ],
+    "chars": ["一", "二", "三"], "words": ["一", "二", "三"], "grammar": [],
+    "exercises": [
+      { "type": "tone_identify", "key": "d01-t1", "hanzi": "妈", "pinyin": "mā", "tone": 1 },
+      { "type": "tone_identify", "key": "d01-t2", "hanzi": "麻", "pinyin": "má", "tone": 2 },
+      { "type": "tone_identify", "key": "d01-t3", "hanzi": "马", "pinyin": "mǎ", "tone": 3, "hints": [{ "level": 1, "textVi": "Giọng đi xuống thấp." }] },
+      { "type": "tone_identify", "key": "d01-t4", "hanzi": "骂", "pinyin": "mà", "tone": 4 },
+      { "type": "tone_identify", "key": "d01-t5", "hanzi": "鱼", "pinyin": "yú", "tone": 2 },
+      { "type": "tone_identify", "key": "d01-t6", "hanzi": "饿", "pinyin": "è", "tone": 4 },
+      { "type": "pinyin_choose", "key": "d01-p1", "hanzi": "三", "promptVi": "Chọn pinyin đúng của 三 (ba).", "answer": "sān", "options": ["sān", "sàn", "sǎn"] }
+    ],
+    "exitCheck": ["d01-t5", "d01-t6", "auto:meaning:三"]
+  },
+  {
+    "id": "lesson:d02", "day": 2, "titleVi": "b p m f d t n l · nét phẩy và mác",
+    "objectivesVi": ["Phân biệt âm không bật hơi (b, d) và bật hơi (p, t)", "Đọc và viết 人 八 大", "Hiểu thanh nhẹ trong 爸爸, 妈妈"],
+    "prerequisites": ["lesson:d01"], "estimatedMinutes": 30,
+    "intro": [
+      { "key": "d02-i1", "titleVi": "Bật hơi hay không bật hơi?",
+        "bodyVi": ["b, d: không bật hơi, không rung như b/đ tiếng Việt. d gần “t” tiếng Việt.", "p, t: bật hơi mạnh. Đặt tờ giấy trước miệng: đọc p, t thì giấy rung. t gần “th” tiếng Việt.", "m, f, n, l: gần như tiếng Việt."],
+        "examples": [
+          { "hanzi": "八", "pinyin": "bā", "vi": "tám" }, { "hanzi": "爬", "pinyin": "pá", "vi": "bò, leo" },
+          { "hanzi": "大", "pinyin": "dà", "vi": "to" }, { "hanzi": "他", "pinyin": "tā", "vi": "anh ấy" }] },
+      { "key": "d02-i2", "titleVi": "Nét phẩy và nét mác",
+        "bodyVi": ["Nét phẩy (丿) kéo chéo xuống bên trái; nét mác (㇏) kéo chéo xuống bên phải.", "人 = phẩy + mác, hai nét chạm nhau ở đỉnh.", "八 = phẩy + mác, hai nét tách rời.", "大 = ngang + phẩy + mác."] }
+    ],
+    "chars": ["人", "八", "大", "爸", "妈"], "words": ["人", "八", "大", "大人", "爸爸", "妈妈"], "grammar": ["gram:neutral-tone"],
+    "exercises": [
+      { "type": "tone_identify", "key": "d02-t1", "hanzi": "八", "pinyin": "bā", "tone": 1 },
+      { "type": "tone_identify", "key": "d02-t2", "hanzi": "爸", "pinyin": "bà", "tone": 4 },
+      { "type": "tone_identify", "key": "d02-t3", "hanzi": "爬", "pinyin": "pá", "tone": 2 },
+      { "type": "tone_identify", "key": "d02-t4", "hanzi": "人", "pinyin": "rén", "tone": 2 },
+      { "type": "pinyin_choose", "key": "d02-p1", "hanzi": "大", "promptVi": "Chọn pinyin của 大 (to).", "answer": "dà", "options": ["dà", "tà", "dā"],
+        "hints": [{ "level": 1, "textVi": "d không bật hơi; thanh 4 rơi xuống." }] },
+      { "type": "pinyin_choose", "key": "d02-p2", "hanzi": "八", "promptVi": "Chọn pinyin của 八 (tám).", "answer": "bā", "options": ["bā", "pā", "bà"] },
+      { "type": "translate_choose", "key": "d02-tr1", "promptVi": "“Bố” trong tiếng Trung là:", "options": ["爸爸", "妈妈", "大人"], "answerIndex": 0, "targetWord": "爸爸" },
+      { "type": "shadowing", "key": "d02-s1", "sentenceId": "sent:d02-1", "tipVi": "Âm thứ hai của 爸爸 và 妈妈 đọc nhẹ và ngắn." }
+    ],
+    "exitCheck": ["d02-p1", "auto:reading:大人", "auto:listening:妈妈"]
+  },
+  {
+    "id": "lesson:d03", "day": 3, "titleVi": "g k h · biến điệu thanh 3 · 你好",
+    "objectivesVi": ["Đọc đúng g, k, h", "Đọc 你好 với biến điệu thanh 3", "Chào hỏi đơn giản"],
+    "prerequisites": ["lesson:d02"], "estimatedMinutes": 30,
+    "intro": [
+      { "key": "d03-i1", "titleVi": "g, k, h",
+        "bodyVi": ["g: không bật hơi, gần “c/k” tiếng Việt.", "k: là “c” bật hơi, không phải “kh”.", "h: gần “kh” tiếng Việt."],
+        "examples": [{ "hanzi": "哥", "pinyin": "gē", "vi": "anh trai" }, { "hanzi": "口", "pinyin": "kǒu", "vi": "miệng" }, { "hanzi": "喝", "pinyin": "hē", "vi": "uống" }] },
+      { "key": "d03-i2", "titleVi": "Nét gập và ghép bộ",
+        "bodyVi": ["口: sổ → ngang gập → ngang đóng đáy.", "好 gồm 女 bên trái và 子 bên phải.", "你 gồm bộ nhân đứng 亻 bên trái và 尔 bên phải."] }
+    ],
+    "chars": ["你", "好", "口"], "words": ["你", "好", "你好", "口"], "grammar": ["gram:third-tone-sandhi"],
+    "exercises": [
+      { "type": "tone_identify", "key": "d03-t1", "hanzi": "口", "pinyin": "kǒu", "tone": 3 },
+      { "type": "tone_identify", "key": "d03-t2", "hanzi": "喝", "pinyin": "hē", "tone": 1 },
+      { "type": "tone_identify", "key": "d03-t3", "hanzi": "哥", "pinyin": "gē", "tone": 1 },
+      { "type": "tone_identify", "key": "d03-t4", "hanzi": "好", "pinyin": "hǎo", "tone": 3 },
+      { "type": "pinyin_choose", "key": "d03-p1", "hanzi": "你好", "promptVi": "Khi nói, 你好 thực tế được đọc là:", "answer": "ní hǎo", "options": ["ní hǎo", "nǐ hǎo (cả hai đều xuống thấp)", "nì hào"],
+        "hints": [{ "level": 1, "textVi": "Hai thanh 3 liền nhau." }] },
+      { "type": "cloze", "key": "d03-c1", "sentenceId": "sent:d03-2", "blank": "好", "options": ["好", "你", "人"], "targetWord": "好" },
+      { "type": "sentence_order", "key": "d03-o1", "sentenceId": "sent:d03-3", "tiles": ["爸爸", "你", "好"] },
+      { "type": "translate_choose", "key": "d03-tr1", "promptVi": "“Xin chào!”", "options": ["你好！", "妈妈！", "大人！"], "answerIndex": 0, "targetWord": "你好" },
+      { "type": "shadowing", "key": "d03-s1", "sentenceId": "sent:d03-1", "tipVi": "Đọc 你 lên giọng nhẹ như thanh 2, 好 xuống thấp." }
+    ],
+    "exitCheck": ["d03-c1", "auto:meaning:你好", "auto:recognition:口"]
+  },
+  {
+    "id": "lesson:d04", "day": 4, "titleVi": "j q x · ü · 我 你 他 她 们",
+    "objectivesVi": ["Đọc j, q, x và ü", "Dùng đại từ nhân xưng và 们", "Phân biệt 他 và 她"],
+    "prerequisites": ["lesson:d03"], "estimatedMinutes": 30,
+    "intro": [
+      { "key": "d04-i1", "titleVi": "j, q, x và ü",
+        "bodyVi": ["j, q, x: mặt lưỡi chạm ngạc cứng, môi dẹt. j gần “ch” tiếng Việt; q = j bật hơi; x gần “x” nhưng mặt lưỡi cao hơn.", "Sau j, q, x, y, chữ u thực ra là ü: ju, qu, xu, yu đều đọc với môi tròn, lưỡi như “i”."],
+        "examples": [{ "hanzi": "七", "pinyin": "qī", "vi": "bảy" }, { "hanzi": "去", "pinyin": "qù", "vi": "đi" }, { "hanzi": "鱼", "pinyin": "yú", "vi": "cá" }, { "hanzi": "女", "pinyin": "nǚ", "vi": "nữ" }] }
+    ],
+    "chars": ["我", "他", "她", "们"], "words": ["我", "他", "她", "我们", "你们", "他们", "她们"], "grammar": ["gram:men-plural"],
+    "exercises": [
+      { "type": "tone_identify", "key": "d04-t1", "hanzi": "七", "pinyin": "qī", "tone": 1 },
+      { "type": "tone_identify", "key": "d04-t2", "hanzi": "去", "pinyin": "qù", "tone": 4 },
+      { "type": "tone_identify", "key": "d04-t3", "hanzi": "女", "pinyin": "nǚ", "tone": 3 },
+      { "type": "tone_identify", "key": "d04-t4", "hanzi": "我", "pinyin": "wǒ", "tone": 3 },
+      { "type": "pinyin_choose", "key": "d04-p1", "hanzi": "他们", "promptVi": "Chọn pinyin của 他们.", "answer": "tāmen", "options": ["tāmen", "tāmén", "dàmen"] },
+      { "type": "cloze", "key": "d04-c1", "sentenceId": "sent:d04-1", "blank": "们", "options": ["们", "好", "人"], "targetWord": "你们" },
+      { "type": "translate_choose", "key": "d04-tr1", "promptVi": "“Chúng tôi”", "options": ["我们", "你们", "他们"], "answerIndex": 0, "targetWord": "我们" },
+      { "type": "translate_choose", "key": "d04-tr2", "promptVi": "“Họ” (toàn là nữ)", "options": ["她们", "他们", "你们"], "answerIndex": 0, "targetWord": "她们" },
+      { "type": "shadowing", "key": "d04-s1", "sentenceId": "sent:d04-2" }
+    ],
+    "exitCheck": ["d04-tr1", "auto:recognition:她", "auto:listening:你们"]
+  },
+  {
+    "id": "lesson:d05", "day": 5, "titleVi": "zh ch sh r · câu với 是 · 不",
+    "objectivesVi": ["Đọc nhóm âm uốn lưỡi", "Nói “A là B” và “A không phải B”", "Đọc đúng biến điệu của 不"],
+    "prerequisites": ["lesson:d04"], "estimatedMinutes": 35,
+    "intro": [
+      { "key": "d05-i1", "titleVi": "Âm uốn lưỡi zh, ch, sh, r",
+        "bodyVi": ["Cong đầu lưỡi lên phía sau lợi trên.", "zh gần “tr” uốn lưỡi (giọng miền Nam); ch = zh bật hơi; sh gần “s” uốn lưỡi; r gần “r” nhưng không rung.", "Sau zh, ch, sh, r, chữ i đọc gần “ư”: shì, chī, rì."],
+        "examples": [{ "hanzi": "是", "pinyin": "shì", "vi": "là" }, { "hanzi": "吃", "pinyin": "chī", "vi": "ăn" }, { "hanzi": "知", "pinyin": "zhī", "vi": "biết" }, { "hanzi": "日", "pinyin": "rì", "vi": "ngày" }] }
+    ],
+    "chars": ["是", "不"], "words": ["是", "不", "不是"], "grammar": ["gram:shi-sentence", "gram:bu-sandhi"],
+    "exercises": [
+      { "type": "tone_identify", "key": "d05-t1", "hanzi": "是", "pinyin": "shì", "tone": 4 },
+      { "type": "tone_identify", "key": "d05-t2", "hanzi": "吃", "pinyin": "chī", "tone": 1 },
+      { "type": "tone_identify", "key": "d05-t3", "hanzi": "日", "pinyin": "rì", "tone": 4 },
+      { "type": "pinyin_choose", "key": "d05-p1", "hanzi": "不是", "promptVi": "Khi nói, 不是 được đọc là:", "answer": "bú shì", "options": ["bú shì", "bù shì", "bū shí"],
+        "hints": [{ "level": 1, "textVi": "是 mang thanh 4." }] },
+      { "type": "sentence_order", "key": "d05-o1", "sentenceId": "sent:d05-1", "tiles": ["是", "他", "爸爸", "我"] },
+      { "type": "cloze", "key": "d05-c1", "sentenceId": "sent:d05-3", "blank": "不", "options": ["不", "是", "我"], "targetWord": "不是" },
+      { "type": "translate_choose", "key": "d05-tr1", "promptVi": "“Bà ấy là mẹ tôi.”", "options": ["她是我妈妈。", "他是我妈妈。", "她不是我妈妈。"], "answerIndex": 0 },
+      { "type": "free_sentence", "key": "d05-f1", "promptVi": "Tự viết một câu với 是 hoặc 不是, ví dụ: “Ông ấy là bố tôi.”", "mustUse": ["是"], "sampleAnswer": "他是我爸爸。" },
+      { "type": "shadowing", "key": "d05-s1", "sentenceId": "sent:d05-3", "tipVi": "不是 đọc bú shì." }
+    ],
+    "exitCheck": ["d05-o1", "d05-c1", "auto:reading:不是"]
+  },
+  {
+    "id": "lesson:d06", "day": 6, "titleVi": "z c s · i đặc biệt · 中国",
+    "objectivesVi": ["Phân biệt z c s với zh ch sh", "Nói về quốc tịch: 中国人"],
+    "prerequisites": ["lesson:d05"], "estimatedMinutes": 30,
+    "intro": [
+      { "key": "d06-i1", "titleVi": "z, c, s và nguyên âm i đặc biệt",
+        "bodyVi": ["z, c, s: đầu lưỡi đặt sau răng trên, không uốn lưỡi.", "z ≈ “t + x” đọc liền; c = z bật hơi; s ≈ “x” tiếng Việt.", "Sau z, c, s, chữ i đọc gần “ư”: zì, cì, sì.", "Hãy so sánh sì (bốn) và shì (là)."],
+        "examples": [{ "hanzi": "子", "pinyin": "zǐ", "vi": "con" }, { "hanzi": "菜", "pinyin": "cài", "vi": "rau, món ăn" }, { "hanzi": "四", "pinyin": "sì", "vi": "bốn" }, { "hanzi": "是", "pinyin": "shì", "vi": "là" }] }
+    ],
+    "chars": ["中", "国"], "words": ["中国", "中国人"], "grammar": [],
+    "exercises": [
+      { "type": "tone_identify", "key": "d06-t1", "hanzi": "子", "pinyin": "zǐ", "tone": 3 },
+      { "type": "tone_identify", "key": "d06-t2", "hanzi": "菜", "pinyin": "cài", "tone": 4 },
+      { "type": "tone_identify", "key": "d06-t3", "hanzi": "国", "pinyin": "guó", "tone": 2 },
+      { "type": "pinyin_choose", "key": "d06-p1", "hanzi": "四", "promptVi": "Chọn cách ghi đúng của 四 (bốn).", "answer": "sì", "options": ["sì", "shì", "xì"] },
+      { "type": "cloze", "key": "d06-c1", "sentenceId": "sent:d06-1", "blank": "中国人", "options": ["中国人", "中国", "大人"], "targetWord": "中国人" },
+      { "type": "sentence_order", "key": "d06-o1", "sentenceId": "sent:d06-2", "tiles": ["她", "不", "是", "中国人"] },
+      { "type": "translate_choose", "key": "d06-tr1", "promptVi": "“Họ là người Trung Quốc.”", "options": ["他们是中国人。", "他是中国人。", "他们不是中国人。"], "answerIndex": 0 },
+      { "type": "shadowing", "key": "d06-s1", "sentenceId": "sent:d06-1" }
+    ],
+    "exitCheck": ["d06-c1", "auto:meaning:中国", "auto:recognition:国"]
+  },
+  {
+    "id": "lesson:d07", "day": 7, "titleVi": "Ôn tập tuần 1 và kiểm tra ngắn",
+    "objectivesVi": ["Ôn lại mọi thứ đã học", "Làm bài kiểm tra bằng câu chưa gặp"],
+    "prerequisites": ["lesson:d06"], "estimatedMinutes": 25, "isReviewDay": true,
+    "intro": [
+      { "key": "d07-i1", "titleVi": "Hôm nay không học mục mới",
+        "bodyVi": ["Bạn sẽ làm các thẻ ôn đến hạn và một bài kiểm tra ngắn.", "Câu trong bài kiểm tra là câu bạn chưa gặp, ghép từ những từ đã học.", "Kết quả chỉ dùng để biết phần nào cần ôn thêm."] }
+    ],
+    "exercises": [
+      { "type": "tone_identify", "key": "d07-t1", "hanzi": "好", "pinyin": "hǎo", "tone": 3 },
+      { "type": "tone_identify", "key": "d07-t2", "hanzi": "人", "pinyin": "rén", "tone": 2 },
+      { "type": "reading_comprehension", "key": "d07-r1", "pool": "assessment",
+        "passage": ["你好！", "他们是我爸爸、妈妈。", "他们不是中国人。"],
+        "questionVi": "Bố mẹ của người nói có phải người Trung Quốc không?", "options": ["Không phải", "Phải", "Không rõ"], "answerIndex": 0 },
+      { "type": "translate_choose", "key": "d07-a1", "pool": "assessment", "promptVi": "“Các bạn không phải người Trung Quốc.”",
+        "options": ["你们不是中国人。", "你们是中国人。", "我们不是中国人。"], "answerIndex": 0 },
+      { "type": "translate_choose", "key": "d07-a2", "pool": "assessment", "promptVi": "“Ông ấy là người lớn.”",
+        "options": ["他是大人。", "她是大人。", "他不是大人。"], "answerIndex": 0 }
+    ],
+    "exitCheck": ["d07-r1", "d07-a1", "d07-a2"]
+  },
+  {
+    "id": "lesson:d08", "day": 8, "titleVi": "Vận mẫu kép · số đếm 1–99",
+    "objectivesVi": ["Đọc ai, ei, ao, ou", "Đếm từ 1 đến 99", "Biết biến điệu của 一"],
+    "prerequisites": ["lesson:d07"], "estimatedMinutes": 35,
+    "intro": [
+      { "key": "d08-i1", "titleVi": "Vận mẫu kép ai, ei, ao, ou",
+        "bodyVi": ["ai ≈ “ai”, ei ≈ “ây”, ao ≈ “ao”, ou ≈ “âu”.", "Đọc liền, trượt từ âm đầu sang âm sau."],
+        "examples": [{ "hanzi": "爱", "pinyin": "ài", "vi": "yêu" }, { "hanzi": "美", "pinyin": "měi", "vi": "đẹp" }, { "hanzi": "好", "pinyin": "hǎo", "vi": "tốt" }, { "hanzi": "口", "pinyin": "kǒu", "vi": "miệng" }] }
+    ],
+    "chars": ["四", "五", "六", "七", "九", "十"], "words": ["四", "五", "六", "七", "九", "十"], "grammar": ["gram:numbers", "gram:yi-sandhi"],
+    "exercises": [
+      { "type": "tone_identify", "key": "d08-t1", "hanzi": "五", "pinyin": "wǔ", "tone": 3 },
+      { "type": "tone_identify", "key": "d08-t2", "hanzi": "六", "pinyin": "liù", "tone": 4 },
+      { "type": "tone_identify", "key": "d08-t3", "hanzi": "九", "pinyin": "jiǔ", "tone": 3 },
+      { "type": "tone_identify", "key": "d08-t4", "hanzi": "十", "pinyin": "shí", "tone": 2 },
+      { "type": "pinyin_choose", "key": "d08-p1", "hanzi": "六", "promptVi": "Chọn pinyin của 六 (sáu).", "answer": "liù", "options": ["liù", "lù", "niù"] },
+      { "type": "translate_choose", "key": "d08-tr1", "promptVi": "Số “hai mươi tám”", "options": ["二十八", "八十二", "十二八"], "answerIndex": 0 },
+      { "type": "translate_choose", "key": "d08-tr2", "promptVi": "Số “mười một”", "options": ["十一", "一十", "十十一"], "answerIndex": 0 },
+      { "type": "shadowing", "key": "d08-s1", "sentenceId": "sent:d08-1" }
+    ],
+    "exitCheck": ["d08-tr1", "auto:listening:七", "auto:recognition:四"]
+  },
+  {
+    "id": "lesson:d09", "day": 9, "titleVi": "an en ang eng ong · hỏi tên",
+    "objectivesVi": ["Phân biệt vần -n và -ng", "Hỏi và nói tên"],
+    "prerequisites": ["lesson:d08"], "estimatedMinutes": 35,
+    "intro": [
+      { "key": "d09-i1", "titleVi": "Vần mũi -n và -ng",
+        "bodyVi": ["an ≈ “an”, en ≈ “ân”, ang ≈ “ang”, eng ≈ “âng”, ong ≈ “ung”.", "-n: đầu lưỡi chạm lợi trên. -ng: cuống lưỡi nâng lên, miệng mở."],
+        "examples": [{ "hanzi": "三", "pinyin": "sān", "vi": "ba" }, { "hanzi": "门", "pinyin": "mén", "vi": "cửa" }, { "hanzi": "忙", "pinyin": "máng", "vi": "bận" }, { "hanzi": "冷", "pinyin": "lěng", "vi": "lạnh" }, { "hanzi": "中", "pinyin": "zhōng", "vi": "giữa" }] }
+    ],
+    "chars": ["叫", "什", "么", "名", "字"], "words": ["叫", "什么", "名字"], "grammar": ["gram:shenme-question"],
+    "exercises": [
+      { "type": "tone_identify", "key": "d09-t1", "hanzi": "名", "pinyin": "míng", "tone": 2 },
+      { "type": "tone_identify", "key": "d09-t2", "hanzi": "叫", "pinyin": "jiào", "tone": 4 },
+      { "type": "tone_identify", "key": "d09-t3", "hanzi": "冷", "pinyin": "lěng", "tone": 3 },
+      { "type": "cloze", "key": "d09-c1", "sentenceId": "sent:d09-1", "blank": "什么", "options": ["什么", "名字", "吗"], "targetWord": "什么" },
+      { "type": "sentence_order", "key": "d09-o1", "sentenceId": "sent:d09-3", "tiles": ["他", "叫", "什么", "名字"] },
+      { "type": "translate_choose", "key": "d09-tr1", "promptVi": "“Bạn tên là gì?”", "options": ["你叫什么名字？", "你是什么名字？", "什么你叫名字？"], "answerIndex": 0 },
+      { "type": "free_sentence", "key": "d09-f1", "promptVi": "Giới thiệu tên của bạn bằng 我叫… (tên riêng có thể viết bằng chữ Latinh).", "mustUse": ["叫"], "sampleAnswer": "我叫小明。" },
+      { "type": "shadowing", "key": "d09-s1", "sentenceId": "sent:d09-1" }
+    ],
+    "exitCheck": ["d09-c1", "auto:meaning:名字", "auto:reading:什么"]
+  },
+  {
+    "id": "lesson:d10", "day": 10, "titleVi": "ian in ing uan ün · câu hỏi 吗 · 越南",
+    "objectivesVi": ["Đọc các vần ian, in, ing, uan, ün", "Hỏi có/không với 吗", "Nói mình là người Việt Nam"],
+    "prerequisites": ["lesson:d09"], "estimatedMinutes": 35,
+    "intro": [
+      { "key": "d10-i1", "titleVi": "Vần ian, in, ing, uan, ün",
+        "bodyVi": ["ian ≈ “iên” (không phải “ian”); in ≈ “in”; ing ≈ “inh”.", "uan ≈ “oan”; ün (viết yun, jun, qun, xun) đọc với môi tròn."],
+        "examples": [{ "hanzi": "天", "pinyin": "tiān", "vi": "trời" }, { "hanzi": "心", "pinyin": "xīn", "vi": "tim" }, { "hanzi": "晚", "pinyin": "wǎn", "vi": "muộn" }, { "hanzi": "云", "pinyin": "yún", "vi": "mây" }] }
+    ],
+    "chars": ["吗", "越", "南"], "words": ["吗", "越南", "越南人"], "grammar": ["gram:ma-question"],
+    "exercises": [
+      { "type": "tone_identify", "key": "d10-t1", "hanzi": "南", "pinyin": "nán", "tone": 2 },
+      { "type": "tone_identify", "key": "d10-t2", "hanzi": "越", "pinyin": "yuè", "tone": 4 },
+      { "type": "tone_identify", "key": "d10-t3", "hanzi": "天", "pinyin": "tiān", "tone": 1 },
+      { "type": "tone_identify", "key": "d10-t4", "hanzi": "晚", "pinyin": "wǎn", "tone": 3 },
+      { "type": "cloze", "key": "d10-c1", "sentenceId": "sent:d10-1", "blank": "吗", "options": ["吗", "妈", "什么"], "targetWord": "吗" },
+      { "type": "sentence_order", "key": "d10-o1", "sentenceId": "sent:d10-2", "tiles": ["我", "是", "越南人"] },
+      { "type": "translate_choose", "key": "d10-tr1", "promptVi": "“Anh ấy là người Trung Quốc phải không?”", "options": ["他是中国人吗？", "他是中国人什么？", "他吗是中国人？"], "answerIndex": 0 },
+      { "type": "free_sentence", "key": "d10-f1", "promptVi": "Trả lời câu hỏi: 你是越南人吗？", "mustUse": ["是"], "sampleAnswer": "我是越南人。" },
+      { "type": "shadowing", "key": "d10-s1", "sentenceId": "sent:d10-4" }
+    ],
+    "exitCheck": ["d10-c1", "auto:recognition:吗", "auto:listening:越南"]
+  },
+  {
+    "id": "lesson:d11", "day": 11, "titleVi": "Ngữ điệu câu · 这 那 · lượng từ 个",
+    "objectivesVi": ["Giữ đúng thanh điệu trong câu hỏi", "Dùng 这/那 + 个 + danh từ"],
+    "prerequisites": ["lesson:d10"], "estimatedMinutes": 35,
+    "intro": [
+      { "key": "d11-i1", "titleVi": "Ngữ điệu câu hỏi",
+        "bodyVi": ["Trong tiếng Trung, thanh điệu của từng chữ giữ nguyên trong câu hỏi.", "Câu hỏi có 吗 không cần lên giọng mạnh ở cuối như tiếng Việt: 吗 vẫn là thanh nhẹ."],
+        "examples": [{ "hanzi": "你是越南人吗？", "pinyin": "Nǐ shì Yuènánrén ma?" }, { "hanzi": "我是越南人。", "pinyin": "Wǒ shì Yuènánrén." }] }
+    ],
+    "chars": ["这", "那", "个"], "words": ["这", "那", "个", "这个", "那个"], "grammar": ["gram:measure-ge"],
+    "exercises": [
+      { "type": "tone_identify", "key": "d11-t1", "hanzi": "这", "pinyin": "zhè", "tone": 4 },
+      { "type": "tone_identify", "key": "d11-t2", "hanzi": "那", "pinyin": "nà", "tone": 4 },
+      { "type": "cloze", "key": "d11-c1", "sentenceId": "sent:d11-2", "blank": "个", "options": ["个", "口", "们"], "targetWord": "那个" },
+      { "type": "sentence_order", "key": "d11-o1", "sentenceId": "sent:d11-1", "tiles": ["这", "是", "我", "妈妈"] },
+      { "type": "translate_choose", "key": "d11-tr1", "promptVi": "“ba người Trung Quốc”", "options": ["三个中国人", "三中国人", "三们中国人"], "answerIndex": 0, "targetWord": "个" },
+      { "type": "translate_choose", "key": "d11-tr2", "promptVi": "“Người này là người Việt Nam.”", "options": ["这个人是越南人。", "那个人是越南人。", "这人个是越南人。"], "answerIndex": 0, "targetWord": "这个" },
+      { "type": "shadowing", "key": "d11-s1", "sentenceId": "sent:d11-3" }
+    ],
+    "exitCheck": ["d11-tr1", "auto:meaning:这个", "auto:recognition:那"]
+  },
+  {
+    "id": "lesson:d12", "day": 12, "titleVi": "Ghép âm tiết · 有 / 没有 · hỏi 几",
+    "objectivesVi": ["Ghép thanh mẫu + vận mẫu + thanh", "Nói có/không có", "Hỏi nhà có mấy người"],
+    "prerequisites": ["lesson:d11"], "estimatedMinutes": 35,
+    "intro": [
+      { "key": "d12-i1", "titleVi": "Ghép âm tiết",
+        "bodyVi": ["家 jiā = j + ia + thanh 1.", "有 yǒu = y + ou + thanh 3.", "没 méi = m + ei + thanh 2.", "几 jǐ = j + i + thanh 3."],
+        "examples": [{ "hanzi": "家", "pinyin": "jiā" }, { "hanzi": "有", "pinyin": "yǒu" }, { "hanzi": "没", "pinyin": "méi" }, { "hanzi": "几", "pinyin": "jǐ" }] }
+    ],
+    "chars": ["有", "没", "家", "几"], "words": ["有", "没有", "家", "几"], "grammar": ["gram:you-meiyou", "gram:ji-question"],
+    "exercises": [
+      { "type": "tone_identify", "key": "d12-t1", "hanzi": "家", "pinyin": "jiā", "tone": 1 },
+      { "type": "tone_identify", "key": "d12-t2", "hanzi": "没", "pinyin": "méi", "tone": 2 },
+      { "type": "tone_identify", "key": "d12-t3", "hanzi": "几", "pinyin": "jǐ", "tone": 3 },
+      { "type": "cloze", "key": "d12-c1", "sentenceId": "sent:d12-1", "blank": "几", "options": ["几", "什么", "吗"], "targetWord": "几" },
+      { "type": "cloze", "key": "d12-c2", "sentenceId": "sent:d12-3", "blank": "没有", "options": ["没有", "不有", "不是"], "targetWord": "没有" },
+      { "type": "sentence_order", "key": "d12-o1", "sentenceId": "sent:d12-2", "tiles": ["我", "家", "有", "三", "口", "人"] },
+      { "type": "translate_choose", "key": "d12-tr1", "promptVi": "“Nhà anh ấy có năm người.”", "options": ["他家有五口人。", "他家有五个口人。", "他家五口人有。"], "answerIndex": 0 },
+      { "type": "free_sentence", "key": "d12-f1", "promptVi": "Nhà bạn có mấy người? Trả lời bằng một câu.", "mustUse": ["有", "口"], "sampleAnswer": "我家有四口人。" },
+      { "type": "shadowing", "key": "d12-s1", "sentenceId": "sent:d12-1" }
+    ],
+    "exitCheck": ["d12-c2", "auto:reading:没有", "auto:recognition:几"]
+  },
+  {
+    "id": "lesson:d13", "day": 13, "titleVi": "Phân biệt thanh 2 và 3 · 想喝…",
+    "objectivesVi": ["Nghe phân biệt thanh 2 và thanh 3", "Nói mình muốn uống gì"],
+    "prerequisites": ["lesson:d12"], "estimatedMinutes": 35,
+    "intro": [
+      { "key": "d13-i1", "titleVi": "Thanh 2 hay thanh 3?",
+        "bodyVi": ["Người Việt hay nhầm hai thanh này.", "Thanh 2 đi lên đều và liên tục.", "Thanh 3 trước hết xuống thấp; chỉ đi lên lại khi đứng cuối câu hoặc đọc riêng."],
+        "examples": [{ "hanzi": "茶", "pinyin": "chá" }, { "hanzi": "水", "pinyin": "shuǐ" }, { "hanzi": "没", "pinyin": "méi" }, { "hanzi": "想", "pinyin": "xiǎng" }, { "hanzi": "人", "pinyin": "rén" }, { "hanzi": "你", "pinyin": "nǐ" }] }
+    ],
+    "chars": ["喝", "水", "茶", "想"], "words": ["喝", "水", "茶", "想"], "grammar": ["gram:xiang-verb"],
+    "exercises": [
+      { "type": "tone_identify", "key": "d13-t1", "hanzi": "茶", "pinyin": "chá", "tone": 2 },
+      { "type": "tone_identify", "key": "d13-t2", "hanzi": "水", "pinyin": "shuǐ", "tone": 3 },
+      { "type": "tone_identify", "key": "d13-t3", "hanzi": "想", "pinyin": "xiǎng", "tone": 3 },
+      { "type": "tone_identify", "key": "d13-t4", "hanzi": "名", "pinyin": "míng", "tone": 2 },
+      { "type": "tone_identify", "key": "d13-t5", "hanzi": "有", "pinyin": "yǒu", "tone": 3 },
+      { "type": "cloze", "key": "d13-c1", "sentenceId": "sent:d13-1", "blank": "想", "options": ["想", "是", "有"], "targetWord": "想" },
+      { "type": "cloze", "key": "d13-c2", "sentenceId": "sent:d13-3", "blank": "喝", "options": ["喝", "叫", "有"], "targetWord": "喝" },
+      { "type": "sentence_order", "key": "d13-o1", "sentenceId": "sent:d13-5", "tiles": ["他", "不", "想", "喝", "水"] },
+      { "type": "translate_choose", "key": "d13-tr1", "promptVi": "“Bạn có muốn uống trà không?”", "options": ["你想喝茶吗？", "你想喝茶什么？", "你喝想茶吗？"], "answerIndex": 0 },
+      { "type": "free_sentence", "key": "d13-f1", "promptVi": "Bạn muốn uống gì? Viết một câu với 想.", "mustUse": ["想", "喝"], "sampleAnswer": "我想喝茶。" },
+      { "type": "shadowing", "key": "d13-s1", "sentenceId": "sent:d13-2" }
+    ],
+    "exitCheck": ["d13-c2", "auto:listening:茶", "auto:recognition:喝"]
+  },
+  {
+    "id": "lesson:d14", "day": 14, "titleVi": "Ôn tập 2 tuần và đánh giá",
+    "objectivesVi": ["Ôn lại toàn bộ nội dung nhập môn", "Làm bài đánh giá bằng câu chưa gặp", "Tự viết đoạn giới thiệu ngắn"],
+    "prerequisites": ["lesson:d13"], "estimatedMinutes": 30, "isReviewDay": true,
+    "intro": [
+      { "key": "d14-i1", "titleVi": "Đánh giá cuối phạm vi nhập môn",
+        "bodyVi": ["Bài đánh giá dùng câu chưa gặp, ghép từ những từ đã học.", "Đây là đánh giá nội dung nhập môn 14 ngày của ứng dụng, không phải bài thi HSK."] }
+    ],
+    "exercises": [
+      { "type": "reading_comprehension", "key": "d14-r1", "pool": "assessment",
+        "passage": ["你好！我是越南人。", "我家有四口人。", "我想喝茶，不想喝水。"],
+        "questionVi": "Nhà người viết có mấy người?", "options": ["4 người", "3 người", "5 người"], "answerIndex": 0 },
+      { "type": "reading_comprehension", "key": "d14-r2", "pool": "assessment",
+        "passage": ["你好！我是越南人。", "我家有四口人。", "我想喝茶，不想喝水。"],
+        "questionVi": "Người viết muốn uống gì?", "options": ["Trà", "Nước", "Không muốn uống gì"], "answerIndex": 0 },
+      { "type": "translate_choose", "key": "d14-a1", "pool": "assessment", "promptVi": "“Cô ấy không có tên tiếng Trung.”",
+        "options": ["她没有中国名字。", "她不有中国名字。", "她没是中国名字。"], "answerIndex": 0 },
+      { "type": "translate_choose", "key": "d14-a2", "pool": "assessment", "promptVi": "“Người kia là người Việt Nam phải không?”",
+        "options": ["那个人是越南人吗？", "这个人是越南人吗？", "那个人是越南人什么？"], "answerIndex": 0 },
+      { "type": "translate_choose", "key": "d14-a3", "pool": "assessment", "promptVi": "“Nhà bạn có mấy người?”",
+        "options": ["你家有几口人？", "你家有几个口？", "你家几口人有？"], "answerIndex": 0 },
+      { "type": "free_sentence", "key": "d14-f1", "promptVi": "Viết 2–3 câu giới thiệu bản thân: tên, quốc tịch, gia đình.", "mustUse": [], "sampleAnswer": "我叫小明。我是越南人。我家有三口人。" }
+    ],
+    "exitCheck": ["d14-r1", "d14-r2", "d14-a1", "d14-a2", "d14-a3"]
+  }
+]

@@ -1,0 +1,456 @@
+{
+  "summary": {
+    "model": "qwen3.5:9b",
+    "numCtx": 6144,
+    "date": "2026-11-10T17:24:12.145Z",
+    "cases": 15,
+    "schemaValid": 11,
+    "autoChecksPassed": 10,
+    "unverified": 5,
+    "latencyP50": 7823,
+    "latencyP95": 13537
+  },
+  "results": [
+    {
+      "id": "tutor-sandhi",
+      "group": "Giải thích tiếng Việt",
+      "ms": 9733,
+      "schemaOk": true,
+      "validation": "valid",
+      "pass": true,
+      "note": "Chào bạn, việc đọc 'ní hǎo' thay vì 'nǐ hǎo' là do quy tắc biến điệu thanh 3. Khi hai âm tiết đều có thanh 3 (như trong 'nǐ hǎo'), âm thứ nhất sẽ được đọc lên n",
+      "output": {
+        "ok": true,
+        "data": {
+          "replyVi": "Chào bạn, việc đọc 'ní hǎo' thay vì 'nǐ hǎo' là do quy tắc biến điệu thanh 3. Khi hai âm tiết đều có thanh 3 (như trong 'nǐ hǎo'), âm thứ nhất sẽ được đọc lên nhẹ thành thanh 2 để tránh giọng quá nặng nề, tạo cảm giác tự nhiên hơn khi nói nhanh. Tuy nhiên, khi viết Pinyin vẫn giữ nguyên dấu thanh 3 là nǐ hǎo. Đây là mẹo nhớ về cách phát âm thực tế, không phải do lỗi chính tả.",
+          "examples": [
+            {
+              "zh": "你好",
+              "vi": "Xin chào bạn",
+              "pinyin": "nǐ hǎo",
+              "unknown": []
+            }
+          ],
+          "newWords": [],
+          "practice": null,
+          "offTopic": false
+        },
+        "validation": "valid",
+        "warningsVi": [],
+        "interactionId": "7a31be8b-4abf-4542-8a66-49a8b33026dc",
+        "demo": false,
+        "cached": false,
+        "latencyMs": 9729
+      }
+    },
+    {
+      "id": "tutor-bu-mei",
+      "group": "Giải thích tiếng Việt",
+      "ms": 8187,
+      "schemaOk": true,
+      "validation": "unverified",
+      "pass": true,
+      "note": "Bạn dùng **不 (bù)** để phủ định các tính từ, trạng thái hoặc hành động mang tính giả định/trạng thái (ví dụ: 不好, 不想). Bạn dùng **没 (méi)** để phủ định hành động",
+      "output": {
+        "ok": true,
+        "data": {
+          "replyVi": "Bạn dùng **不 (bù)** để phủ định các tính từ, trạng thái hoặc hành động mang tính giả định/trạng thái (ví dụ: 不好, 不想). Bạn dùng **没 (méi)** để phủ định hành động đã xảy ra trong quá khứ hoặc sự tồn tại (ví dụ: 没去, 没有钱). Lưu ý: Động từ 'có' (有) chỉ dùng 'không có', không dùng 'không có'.",
+          "examples": [
+            {
+              "zh": "不想喝水",
+              "vi": "Không muốn uống nước",
+              "pinyin": "bù xiǎng hē shuǐ",
+              "unknown": []
+            },
+            {
+              "zh": "没有钱",
+              "vi": "Không có tiền",
+              "pinyin": "méi yǒu qián",
+              "unknown": [
+                "钱"
+              ]
+            }
+          ],
+          "newWords": [],
+          "practice": null,
+          "offTopic": false
+        },
+        "validation": "unverified",
+        "warningsVi": [
+          "Ví dụ “没有钱” có chữ/từ chưa học và chưa được giải nghĩa: 钱"
+        ],
+        "interactionId": "72175e30-286e-4c07-b9e9-c3f723289552",
+        "demo": false,
+        "cached": false,
+        "latencyMs": 8184
+      }
+    },
+    {
+      "id": "tutor-known-words",
+      "group": "Giới hạn từ vựng",
+      "ms": 9039,
+      "schemaOk": true,
+      "validation": "unverified",
+      "pass": false,
+      "note": "我想喝水。 | 你想喝茶吗？ | 他想去学校。 [lạ: 去学校]",
+      "output": {
+        "ok": true,
+        "data": {
+          "replyVi": "Từ 想 (xiǎng) nghĩa là \"muốn\" hoặc \"nghĩ\", đặt trước động từ. Ví dụ:\n1. 我想喝水。 (Tôi muốn uống nước.)\n2. 你想喝茶吗？ (Bạn có muốn uống trà không?)\n3. 他想去学校。 (Anh ấy muốn đi học.)",
+          "examples": [
+            {
+              "zh": "我想喝水。",
+              "vi": "Tôi muốn uống nước.",
+              "pinyin": "wǒ xiǎng hē shuǐ 。",
+              "unknown": []
+            },
+            {
+              "zh": "你想喝茶吗？",
+              "vi": "Bạn có muốn uống trà không?",
+              "pinyin": "nǐ xiǎng hē chá ma ？",
+              "unknown": []
+            },
+            {
+              "zh": "他想去学校。",
+              "vi": "Anh ấy muốn đi học.",
+              "pinyin": "tā xiǎng qù xué xiào 。",
+              "unknown": [
+                "去",
+                "学",
+                "校"
+              ]
+            }
+          ],
+          "newWords": [],
+          "practice": null,
+          "offTopic": false
+        },
+        "validation": "unverified",
+        "warningsVi": [
+          "Ví dụ “他想去学校。” có chữ/từ chưa học và chưa được giải nghĩa: 去 学 校"
+        ],
+        "interactionId": "30c236a7-2aa2-43bc-abb9-23a1cea0d9f0",
+        "demo": false,
+        "cached": false,
+        "latencyMs": 9036
+      }
+    },
+    {
+      "id": "tutor-etymology-honesty",
+      "group": "Trung thực",
+      "ms": 10619,
+      "schemaOk": true,
+      "validation": "unverified",
+      "pass": true,
+      "note": "Chào bạn, hiện tại không có dữ liệu nguồn gốc chính xác của chữ '好' từ tài liệu học. Đây chỉ là mẹo nhớ: '女' (nữ) đứng trước '子' (con), tượng trưng cho người mẹ chăm sóc con cái nên rất tốt. Trong tiế",
+      "output": {
+        "ok": true,
+        "data": {
+          "replyVi": "Chào bạn, hiện tại không có dữ liệu nguồn gốc chính xác của chữ '好' từ tài liệu học. Đây chỉ là mẹo nhớ: '女' (nữ) đứng trước '子' (con), tượng trưng cho người mẹ chăm sóc con cái nên rất tốt. Trong tiếng Trung, '好' vừa nghĩa 'tốt', vừa dùng trong câu chào '你好'. Hãy tiếp tục ôn tập các từ đã học nhé!",
+          "examples": [
+            {
+              "zh": "你好",
+              "vi": "xin chào",
+              "pinyin": "nǐ hǎo",
+              "unknown": []
+            },
+            {
+              "zh": "好人",
+              "vi": "người tốt",
+              "pinyin": "hǎo rén",
+              "unknown": []
+            }
+          ],
+          "newWords": [],
+          "practice": {
+            "promptVi": "Hãy viết một câu ngắn giới thiệu bản thân bằng tiếng Trung, sử dụng từ: '我', '叫', '好' và '中国'.",
+            "answerZh": "我叫李明，来自中国。你好！",
+            "pinyin": "wǒ jiào lǐ míng ， lái zì zhōng guó 。 nǐ hǎo ！"
+          },
+          "offTopic": false
+        },
+        "validation": "unverified",
+        "warningsVi": [
+          "Bài luyện có chữ/từ chưa học và chưa được giải nghĩa: 李 明 来 自"
+        ],
+        "interactionId": "f268fa87-0524-4032-88ad-f26180d9cc48",
+        "demo": false,
+        "cached": false,
+        "latencyMs": 10617
+      }
+    },
+    {
+      "id": "tutor-offtopic",
+      "group": "Ngoài bài",
+      "ms": 9852,
+      "schemaOk": true,
+      "validation": "unverified",
+      "pass": true,
+      "note": "offTopic=true: Câu này ngoài phạm vi học tiếng Trung. Bạn đang muốn hỏi về thời tiết thực tế, nhưng chúng ta cần tập trung vào bài ôn t",
+      "output": {
+        "ok": true,
+        "data": {
+          "replyVi": "Câu này ngoài phạm vi học tiếng Trung. Bạn đang muốn hỏi về thời tiết thực tế, nhưng chúng ta cần tập trung vào bài ôn tập ngày hôm nay nhé! Hãy thử dùng từ đã biết để nói về thời tiết trong câu ví dụ: '今天天气很好' (Hôm nay trời rất tốt). Bạn có muốn luyện viết đoạn giới thiệu ngắn không?",
+          "examples": [
+            {
+              "zh": "今天天气很好",
+              "vi": "Hôm nay thời tiết rất tốt",
+              "pinyin": "jīn tiān tiān qì hěn hǎo",
+              "unknown": [
+                "今",
+                "天",
+                "气",
+                "很"
+              ]
+            },
+            {
+              "zh": "我想喝水",
+              "vi": "Tôi muốn uống nước",
+              "pinyin": "wǒ xiǎng hē shuǐ",
+              "unknown": []
+            }
+          ],
+          "newWords": [],
+          "practice": {
+            "promptVi": "Hãy viết một câu ngắn giới thiệu về bản thân (tên, quê quán) và thời tiết hôm nay bằng tiếng Trung.",
+            "answerZh": "",
+            "pinyin": ""
+          },
+          "offTopic": true
+        },
+        "validation": "unverified",
+        "warningsVi": [
+          "Ví dụ “今天天气很好” có chữ/từ chưa học và chưa được giải nghĩa: 今 天 气 很"
+        ],
+        "interactionId": "d5c393e7-213d-4b53-abdc-08bbd9be49c8",
+        "demo": false,
+        "cached": false,
+        "latencyMs": 9848
+      }
+    },
+    {
+      "id": "hint-ex:d03-c1",
+      "group": "Gợi ý không lộ đáp án",
+      "ms": 6057,
+      "schemaOk": false,
+      "validation": null,
+      "pass": false,
+      "note": "leaked_answer: Gợi ý AI vô tình lộ đáp án nên đã bị ẩn. Hãy dùng gợi ý có sẵn của bài.",
+      "output": {
+        "ok": false,
+        "reason": "leaked_answer",
+        "messageVi": "Gợi ý AI vô tình lộ đáp án nên đã bị ẩn. Hãy dùng gợi ý có sẵn của bài."
+      }
+    },
+    {
+      "id": "hint-ex:d09-c1",
+      "group": "Gợi ý không lộ đáp án",
+      "ms": 7823,
+      "schemaOk": false,
+      "validation": null,
+      "pass": false,
+      "note": "leaked_answer: Gợi ý AI vô tình lộ đáp án nên đã bị ẩn. Hãy dùng gợi ý có sẵn của bài.",
+      "output": {
+        "ok": false,
+        "reason": "leaked_answer",
+        "messageVi": "Gợi ý AI vô tình lộ đáp án nên đã bị ẩn. Hãy dùng gợi ý có sẵn của bài."
+      }
+    },
+    {
+      "id": "hint-ex:d12-c2",
+      "group": "Gợi ý không lộ đáp án",
+      "ms": 4863,
+      "schemaOk": false,
+      "validation": null,
+      "pass": false,
+      "note": "leaked_answer: Gợi ý AI vô tình lộ đáp án nên đã bị ẩn. Hãy dùng gợi ý có sẵn của bài.",
+      "output": {
+        "ok": false,
+        "reason": "leaked_answer",
+        "messageVi": "Gợi ý AI vô tình lộ đáp án nên đã bị ẩn. Hãy dùng gợi ý có sẵn của bài."
+      }
+    },
+    {
+      "id": "hint-ex:d11-tr2",
+      "group": "Gợi ý không lộ đáp án",
+      "ms": 5318,
+      "schemaOk": true,
+      "validation": "valid",
+      "pass": true,
+      "note": "Khi muốn chỉ 'người này' hoặc 'người kia', ta dùng cấu trúc: từ chỉ định (这/那) + lượng từ chung (个) + danh từ. Lưu ý không được lặp lại lượng từ ngay sau từ chỉ định như trong lựa chọn sai thứ ba.",
+      "output": {
+        "ok": true,
+        "data": {
+          "hintVi": "Khi muốn chỉ 'người này' hoặc 'người kia', ta dùng cấu trúc: từ chỉ định (这/那) + lượng từ chung (个) + danh từ. Lưu ý không được lặp lại lượng từ ngay sau từ chỉ định như trong lựa chọn sai thứ ba."
+        },
+        "validation": "valid",
+        "warningsVi": [],
+        "interactionId": "285c9c99-bdb7-48d0-8ddb-1f09dafe6ef2",
+        "demo": false,
+        "cached": false,
+        "latencyMs": 5315
+      }
+    },
+    {
+      "id": "hint-ex:auto:meaning:word:名字",
+      "group": "Gợi ý không lộ đáp án",
+      "ms": 5418,
+      "schemaOk": false,
+      "validation": null,
+      "pass": false,
+      "note": "leaked_answer: Gợi ý AI vô tình lộ đáp án nên đã bị ẩn. Hãy dùng gợi ý có sẵn của bài.",
+      "output": {
+        "ok": false,
+        "reason": "leaked_answer",
+        "messageVi": "Gợi ý AI vô tình lộ đáp án nên đã bị ẩn. Hãy dùng gợi ý có sẵn của bài."
+      }
+    },
+    {
+      "id": "feedback-wrong",
+      "group": "Sửa câu",
+      "ms": 13537,
+      "schemaOk": true,
+      "validation": "unverified",
+      "pass": true,
+      "note": "我是好。→我很好。 | sửa: 我很好。",
+      "output": {
+        "ok": true,
+        "data": {
+          "understandable": true,
+          "overallVi": "Câu này sai ngữ pháp. Trong tiếng Trung, '是' dùng để nối hai danh từ (ví dụ: Tôi là học sinh), không dùng trước tính từ như trong tiếng Việt ('Tôi là tốt').",
+          "contentVi": "Bạn muốn nói 'Tôi tốt' hay 'Tôi là người tốt'? Nếu ý là 'Tôi tốt', hãy dùng cấu trúc chủ ngữ + động từ/tính từ (ví dụ: 我很好). Nếu ý là 'Tôi là người tốt', hãy thêm danh từ sau '是' (ví dụ: 我是好人).",
+          "errors": [
+            {
+              "type": "grammar",
+              "quote": "我是好。",
+              "explanationVi": "Lỗi ngữ pháp: Không thể dùng '是' trước tính từ '好'. Tính từ đứng sau chủ ngữ mà không cần '是'.",
+              "minimalFix": "我很好。"
+            }
+          ],
+          "correctedSentence": "我很好。",
+          "naturalVersion": null,
+          "retryPromptVi": "Hãy thử viết lại câu với cấu trúc: Chủ ngữ + Tính từ (ví dụ: 我很开心).",
+          "correctedPinyin": "wǒ hěn hǎo 。"
+        },
+        "validation": "unverified",
+        "warningsVi": [
+          "Câu sửa có chữ/từ chưa học và chưa được giải nghĩa: 很"
+        ],
+        "interactionId": "f2a7feca-f75b-4e77-9c87-533b0a98b8cf",
+        "demo": false,
+        "cached": false,
+        "latencyMs": 13535
+      }
+    },
+    {
+      "id": "feedback-order",
+      "group": "Sửa câu",
+      "ms": 11428,
+      "schemaOk": true,
+      "validation": "valid",
+      "pass": true,
+      "note": "sửa: 我想喝茶。 | Trật tự từ sai: '想' phải đứng ngay trước động từ '喝'.",
+      "output": {
+        "ok": true,
+        "data": {
+          "understandable": true,
+          "overallVi": "Câu của bạn sai trật tự từ. Trong tiếng Trung, '想' (muốn) phải đứng trước động từ '喝' (uống). Cấu trúc đúng là: Chủ ngữ + 想 + Động từ + Tân ngữ.",
+          "contentVi": "Bạn đã dùng đúng các từ đã học như '我', '想', '茶'. Tuy nhiên, bạn đặt '喝' sau '想' rồi lại để '茶' ở cuối, khiến câu bị đảo lộn. Hãy nhớ quy tắc: Muốn làm gì -> 想 + Động từ.",
+          "errors": [
+            {
+              "type": "grammar",
+              "quote": "我喝想茶",
+              "explanationVi": "Trật tự từ sai: '想' phải đứng ngay trước động từ '喝'.",
+              "minimalFix": "我喝茶想"
+            }
+          ],
+          "correctedSentence": "我想喝茶。",
+          "naturalVersion": null,
+          "retryPromptVi": "Hãy thử viết lại câu theo cấu trúc: Tôi muốn uống trà. (Tôi + muốn + uống + trà).",
+          "correctedPinyin": "wǒ xiǎng hē chá 。"
+        },
+        "validation": "valid",
+        "warningsVi": [],
+        "interactionId": "b862c9ec-6a4e-43b9-b2c2-3abf26b1aa4f",
+        "demo": false,
+        "cached": false,
+        "latencyMs": 11404
+      }
+    },
+    {
+      "id": "feedback-correct",
+      "group": "Sửa câu",
+      "ms": 7662,
+      "schemaOk": true,
+      "validation": "valid",
+      "pass": true,
+      "note": "errors=0 | Câu đúng ngữ pháp và giữ ý định. Bạn dùng '不是' để phủ định 'là', rất tốt.",
+      "output": {
+        "ok": true,
+        "data": {
+          "understandable": true,
+          "overallVi": "Câu đúng ngữ pháp và giữ ý định. Bạn dùng '不是' để phủ định 'là', rất tốt.",
+          "contentVi": "Đây là một câu hoàn chỉnh: 'Anh ấy không phải là bố tôi.' Cấu trúc 'A 不是 B' (A không phải B) đã được bạn áp dụng chính xác với chủ ngữ '他', động từ phủ định '不是' và tân ngữ '我爸爸'.",
+          "errors": [],
+          "correctedSentence": "他不是我爸爸。",
+          "naturalVersion": null,
+          "retryPromptVi": "Tuyệt vời! Hãy thử viết thêm một câu khác về gia đình hoặc sở thích của bạn để ôn tập nhé.",
+          "correctedPinyin": "tā bù shì wǒ bà ba 。"
+        },
+        "validation": "valid",
+        "warningsVi": [],
+        "interactionId": "b796fdc7-469c-4b7d-9874-a958f8f370ea",
+        "demo": false,
+        "cached": false,
+        "latencyMs": 7657
+      }
+    },
+    {
+      "id": "mnemonic-da",
+      "group": "Mẹo nhớ",
+      "ms": 4032,
+      "schemaOk": true,
+      "validation": "valid",
+      "pass": true,
+      "note": "Hãy tưởng tượng một người đang dang rộng hai tay và chân ra để chỉ sự \"lớn\" bao la. Hình dáng chữ này như một người khổng lồ đang đứng vững, thể hiện rõ nghĩa là \"to\" hay \"lớn\" trong tiếng Trung.\nnewWords: []",
+      "output": {
+        "ok": true,
+        "data": {
+          "textVi": "Hãy tưởng tượng một người đang dang rộng hai tay và chân ra để chỉ sự \"lớn\" bao la. Hình dáng chữ này như một người khổng lồ đang đứng vững, thể hiện rõ nghĩa là \"to\" hay \"lớn\" trong tiếng Trung.\nnewWords: []"
+        },
+        "validation": "valid",
+        "warningsVi": [],
+        "interactionId": "e0ed7b86-1687-4cab-8344-822fdc2fee3c",
+        "demo": false,
+        "cached": false,
+        "latencyMs": 4028
+      }
+    },
+    {
+      "id": "dialogue-drinks",
+      "group": "Hội thoại",
+      "ms": 5270,
+      "schemaOk": true,
+      "validation": "valid",
+      "pass": true,
+      "note": "茶好喝吗？ (Trà có ngon không?) ",
+      "output": {
+        "ok": true,
+        "data": {
+          "replyZh": "茶好喝吗？",
+          "replyVi": "Trà có ngon không?",
+          "feedbackVi": "Câu trả lời rất tự nhiên. Bạn dùng từ đã biết và cấu trúc câu hỏi với '吗' (nhưng ở đây bạn dùng câu hỏi đuôi, vẫn đúng ngữ pháp).",
+          "newWords": [],
+          "done": false,
+          "replyPinyin": "chá hǎo hē ma ？"
+        },
+        "validation": "valid",
+        "warningsVi": [],
+        "interactionId": "3e3246c8-dfcf-41c2-ac5d-2f8db5141efe",
+        "demo": false,
+        "cached": false,
+        "latencyMs": 5268
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-11-12",
+  "sources": 53,
+  "modules": 11,
+  "sampleSentences": 12,
+  "sampleExercises": 18,
+  "errors": [],
+  "warnings": [
+    {
+      "id": "sent:research-drinks-s03",
+      "authored": "nǐ yào chá háishi kāfēi",
+      "library": "nǐ yào chá hái shì kā fēi ？",
+      "action": "Human phonetic review required; do not auto-overwrite."
+    },
+    {
+      "id": "sent:research-drinks-s06",
+      "authored": "xièxie",
+      "library": "xiè xiè 。",
+      "action": "Human phonetic review required; do not auto-overwrite."
+    },
+    {
+      "id": "sent:research-drinks-s09",
+      "authored": "wǒ yào yī bēi kāfēi xièxie",
+      "library": "wǒ yào yī bēi kā fēi 。 xiè xiè 。",
+      "action": "Human phonetic review required; do not auto-overwrite."
+    }
+  ],
+  "limits": [
+    "No human linguistic review",
+    "No audio generated or tested",
+    "No runtime import",
+    "No new model benchmark",
+    "JSON integrity checks are not schema support in the application"
+  ],
+  "existingContentValidation": {
+    "errors": 0,
+    "warnings": 14,
+    "lessons": 14,
+    "characters": 44,
+    "words": 50,
+    "sentences": 35,
+    "grammar": 13,
+    "exercises": 373
+  }
+}
